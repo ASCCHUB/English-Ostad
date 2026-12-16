@@ -1,7 +1,8 @@
 import {lessonPreview} from './lessonPreview.js';
-// One learning path of 10 classes (approved 2026-10-28).
-//  Classes 1–4 are the 110-lesson First Steps course: Class 1 = Level 1, Class 2 = Level 2, Class 3 = Level 3,
-//  Class 4 = Levels 4–5. Classes 5–10 are the earlier adventure classes, unchanged, and open after Class 4.
+// One learning path of 10 classes (approved 2026-10-28; Level 6 added 2026-12-16).
+//  Classes 1–5 are the 130-lesson First Steps course: Class 1 = Level 1, Class 2 = Level 2, Class 3 = Level 3,
+//  Class 4 = Levels 4–5, Class 5 = Level 6 (more sounds, longer words). The old adventure Class 5 (Confident
+//  Learner) is extra practice inside Class 5. Classes 6–10 are the earlier adventure classes and open after Class 5.
 //  Old Class 1–4 units and the old separate sections are not deleted: they appear as extra practice inside the
 //  matching class (or are left out as duplicates of a course lesson), and topics have their own library.
 import {course,words as courseWords,gpcs} from './firstSteps/tasks.js';
@@ -99,12 +100,12 @@ export const topicUnitById=Object.fromEntries(topicUnits.map(u=>[u.id,u]));
 export const topicWord=(topicId,en)=>topicById[topicId]?.words.find(w=>w.en===en)||vocabulary.find(w=>w.en===en)||{en,ps:''};
 
 // ---------- The 10 classes ----------
-const coursePs=['ټکي او اوازونه','اوازونه او لفظونه','د لفظونو لیکل','جملې او قیصې'];
+const coursePs=['ټکي او اوازونه','اوازونه او لفظونه','د لفظونو لیکل','جملې او قیصې','نور اوازونه، اوږده لفظونه'];
 export const pathClasses=[
- ...[[1],[2],[3],[4,5]].map((levels,i)=>({number:i+1,source:'course',levels,
+ ...[[1],[2],[3],[4,5],[6]].map((levels,i)=>({number:i+1,source:'course',levels,
    en:i===3?'Sentences and stories':course.levels.find(l=>l.number===levels[0]).title,ps:coursePs[i],
    lessonIds:course.lessons.filter(l=>levels.includes(l.level)).map(l=>l.id)})),
- ...oldClasses.slice(4).map((c,i)=>({number:i+5,source:'adventure',classIndex:i+4,en:c.title,subtitle:c.subtitle,ps:''}))
+ ...oldClasses.slice(5).map((c,i)=>({number:i+6,source:'adventure',classIndex:i+5,en:c.title,subtitle:c.subtitle,ps:''}))
 ];
 // ---------- Games: each of the 25 belongs to one class (grammar games in Classes 6–10) ----------
 export const gamesByClass={1:['letter-hunt','sound-safari','feed-animal','number-adventure','fox'],2:['word-train'],3:['color-garden'],4:['sentence-builder','story-detective','everyday-english'],5:[],
@@ -127,7 +128,7 @@ export const extraPractice={
   ...workshop.filter(x=>x.cls===4),
   ...readingLessons.map((r,i)=>({kind:'page',page:'reading',index:i,en:r.en||r.title,why:'Read and understand',fits:readingFits(r.en||r.title||'')})).filter(x=>x.fits),
   ...stories.slice(0,5).map((s,i)=>({kind:'page',page:'story-player',index:i,en:s.title,why:'Story corner',fits:s.lines?.every(line=>readingFits(line.en||line))})).filter(x=>x.fits)],
- 5:[{kind:'page',page:'story-player',index:5,en:'The Lost Star',why:'Story corner'},...workshop.filter(x=>x.cls===5),
+ 5:[pathExtra('unit-story','The lost star'),pathExtra('unit-everyday','Home, shops & travel'),pathExtra('unit-write','Tell your own little idea'),{kind:'page',page:'story-player',index:5,en:'The Lost Star',why:'Story corner'},...workshop.filter(x=>x.cls===5),
   ...readingLessons.map((r,i)=>({kind:'page',page:'reading',index:i,en:r.en||r.title,why:'Read and understand',fits:readingFits(r.en||r.title||'')})).filter(x=>!x.fits),
   ...stories.slice(0,5).map((s,i)=>({kind:'page',page:'story-player',index:i,en:s.title,why:'Story corner',fits:s.lines?.every(line=>readingFits(line.en||line))})).filter(x=>!x.fits)],
  6:workshop.filter(x=>x.cls===6)

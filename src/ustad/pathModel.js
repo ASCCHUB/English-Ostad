@@ -81,10 +81,10 @@ export const pathLessons=ordered.map((lesson,index,all)=>{
 export const lessonIndex=id=>pathLessons.findIndex(l=>l.id===id);
 export function lessonDone(profile,lesson){return !!profile.adventure?.events?.['path-'+lesson.id];}
 export function needsPractice(profile,lesson){return !!profile.adventure?.events?.['path-'+lesson.id]?.needsReview;}
-// One learning path (2026-10-28): the 110-lesson course is Classes 1–4, so these adventure lessons for old Classes
-// 1–4 are extra practice (always open, never blocking). Old Classes 5–10 are Classes 5–10 and open, in order, once the
-// course is finished (or a grown-up unlocks them, or the learner was already placed there).
-const FIRST_ADVENTURE_CLASS=4;
+// One learning path (2026-10-28, Level 6 added 2026-12-16): the 130-lesson course is Classes 1–5, so these adventure
+// lessons for old Classes 1–5 are extra practice (always open, never blocking). Old Classes 6–10 are Classes 6–10 and
+// open, in order, once the course is finished (or a grown-up unlocks them, or the learner was already placed there).
+const FIRST_ADVENTURE_CLASS=5;
 const courseFinished=profile=>{const mastered=profile.firstSteps?.mastered||{};return outlineLessons.every(l=>mastered[l.id]);};
 // Status labels: done, current ("Continue here"), next ("Up next"), open (extra practice, or unlocked by a grown-up or start level), later ("Unlocks later").
 export function pathState(profile){
