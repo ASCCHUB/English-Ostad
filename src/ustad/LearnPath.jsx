@@ -1,6 +1,7 @@
 import {useMemo,useState} from 'react';
 import WordPicture from './WordPicture.jsx';
 import {Bi} from './firstSteps/Bilingual.jsx';
+import {support} from './supportCopy.js';
 import {SayIt} from './firstSteps/activities.jsx';
 import {sayWord} from './firstSteps/audio.js';
 import {lessons as courseLessons} from './firstSteps/tasks.js';
@@ -57,7 +58,7 @@ function ExtraShelf({number,unlocked,go}){
  const items=extraPractice[number]||[];if(!items.length||!unlocked)return null;
  return <details className="lp-extra"><summary><Bi en={`Extra practice (${items.length})`} ps={`نور مشق (${items.length})`}/></summary><div className="lp-extra-list">
   {items.map((x,i)=>x.kind==='spell'?<div key={i} className="lp-spell"><Bi as="p" en="Spell the words you can read" ps="هغه لفظونه ولیکئ چې لوستلی یې شئ"/><div>{spellWords(x.level).map(w=><button key={w.id} onClick={()=>go('spelling',w.index)} lang="en">{w.en.toLowerCase()}</button>)}</div></div>
-   :<button key={i} onClick={()=>x.kind==='path'?go('path-lesson',pathLessonIndex(x.id)):go(x.page,x.index)}><small>{x.why}</small><span lang="en">{x.kind==='path'?x.why:x.en}</span></button>)}
+   :<button key={i} onClick={()=>x.kind==='path'?go('path-lesson',pathLessonIndex(x.id)):go(x.page,x.index)}>{x.kind==='path'?<Bi en={x.why} ps={support(x.why)?.ps}/>:<><small>{x.why}</small><span lang="en">{x.en}</span></>}</button>)}
  </div></details>;
 }
 

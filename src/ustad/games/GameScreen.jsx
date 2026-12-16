@@ -36,7 +36,7 @@ export default function GameScreen({gameId,profile,settings,onSettings,onSave,go
  useEffect(()=>{let live=true;loadBank(game.id).then(b=>{if(live)setBank({...b,byId:Object.fromEntries(b.questions.map(q=>[q.id,q]))});}).catch(()=>live&&setFailed(true));loadRecordingManifest();return()=>{live=false;stopSpeech();};},[game.id]);
  const save=fn=>onSave(game.id,fn);
  if(failed)return <section className="gm-screen"><p role="alert">This game could not load. Check your connection and try again.</p><button className="gm-btn" onClick={()=>go('games')}>Back to games</button></section>;
- if(!bank)return <section className="gm-screen"><p role="status">Opening {game.title}…</p></section>;
+ if(!bank)return <section className="gm-screen"><Bi as="p" role="status" en="Opening the game…" ps="لوبه پرانیستل کېږي…"/></section>;
  const begin=opts=>{finishing.current=false;setSummary(null);save(s=>startRound(s,bank,opts));setView('play');};
  const finish=()=>{if(finishing.current)return;finishing.current=true;const {state:next,summary:sum}=finishRound(gameState(profile,game.id));if(!sum){finishing.current=false;return;}save(()=>next);setSummary(sum);setView('summary');};
  const mascot=game.id==='fox-apple'?'/explorers/avatar-fox.png':`/explorers/avatar-${['fox','bunny','turtle'].includes(settings.avatar)?settings.avatar:'fox'}.png`;

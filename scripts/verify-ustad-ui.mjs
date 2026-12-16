@@ -46,8 +46,9 @@ try{
   const tools=renderToStaticMarkup(createElement(ExtraTools,{profile:store.profiles[0],language,go:noop,onCategory:noop,goal:3,todayCount:0,due:0,onStory:noop,onReview:noop}));
   // Parent area: Adult mode only; the old children's sections are class practice and Topics.
   assert.ok(tools.includes('Adult mode'));
-  // One learning path: the home shows the 10-class map; Topics and Play have their own pages.
-  assert.ok(home.includes('lp-map')&&home.includes('Class 10'));
+  // One learning path: the 10-class map has its own page (Classes); Topics and Play have theirs.
+  const classesPage=renderToStaticMarkup(createElement(App,{initialPage:'classes'}));
+  assert.ok(classesPage.includes('lp-map')&&classesPage.includes('Class 10'));
   assert.ok(renderToStaticMarkup(createElement(App,{initialPage:'topics'})).includes('lp-topic-grid'));
   assert.ok(renderToStaticMarkup(createElement(App,{initialPage:'games'})).includes('Letter Hunt'));
   for(const [page,expected] of [['journey','My adventure map'],['path-lesson','Meet your new friends'],['setup','Play as a guest'],['classes','lp-map'],['class-map','Watch → Listen → Join in → Play → Review'],['adventure-lesson','A little apple adventure'],['adventure-game','Letter Hunt'],['play-game','Letter Hunt'],['discover','What will you discover?'],['discover-lesson','Count &amp; add'],['level-check','Quick exam'],['story-library','Story corner'],['story-player','Ali and the apples']])assert.ok(renderToStaticMarkup(createElement(App,{initialPage:page})).includes(expected),page);
