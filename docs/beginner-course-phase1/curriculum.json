@@ -66525,7 +66525,7 @@
           {
             "id": "L4-01-check-3",
             "type": "MeaningChoice",
-            "answer": "a cat",
+            "answer": "a big dog",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -66554,7 +66554,7 @@
           {
             "id": "L4-01-check-4",
             "type": "SentenceOrder",
-            "answer": "a red ball",
+            "answer": "a little fish",
             "constructed": true,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -66583,7 +66583,7 @@
           {
             "id": "L4-01-check-5",
             "type": "MeaningChoice",
-            "answer": "a cat",
+            "answer": "a green frog",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -67241,7 +67241,7 @@
             "id": "L4-02-check-3",
             "type": "MeaningChoice",
             "target": "ali",
-            "answer": "I am Ali.",
+            "answer": "Hello, I am Ali.",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -67271,7 +67271,7 @@
             "id": "L4-02-check-4",
             "type": "SentenceOrder",
             "target": "ayesha",
-            "answer": "I am Ayesha.",
+            "answer": "My name is Ayesha.",
             "constructed": true,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -67301,7 +67301,7 @@
             "id": "L4-02-check-5",
             "type": "MeaningChoice",
             "target": "ali",
-            "answer": "I am Ali.",
+            "answer": "I am six.",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -67918,7 +67918,7 @@
           {
             "id": "L4-03-check-3",
             "type": "MeaningChoice",
-            "answer": "This is a cat.",
+            "answer": "That is a big dog.",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -67947,7 +67947,7 @@
           {
             "id": "L4-03-check-4",
             "type": "SentenceOrder",
-            "answer": "This is a red ball.",
+            "answer": "This is my book.",
             "constructed": true,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -68612,7 +68612,7 @@
             "id": "L4-04-check-3",
             "type": "MeaningChoice",
             "target": "apples",
-            "answer": "I like apples.",
+            "answer": "I like milk.",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -68642,7 +68642,7 @@
             "id": "L4-04-check-4",
             "type": "SentenceOrder",
             "target": "apples",
-            "answer": "I like rice.",
+            "answer": "I like cats and dogs.",
             "constructed": true,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -68672,7 +68672,7 @@
             "id": "L4-04-check-5",
             "type": "MeaningChoice",
             "target": "apples",
-            "answer": "I like apples.",
+            "answer": "I like the green kite.",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -69295,7 +69295,7 @@
           {
             "id": "L4-05-check-3",
             "type": "MeaningChoice",
-            "answer": "This is a cat.",
+            "answer": "Ali is six.",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -69324,7 +69324,7 @@
           {
             "id": "L4-05-check-4",
             "type": "SentenceOrder",
-            "answer": "I like apples.",
+            "answer": "I like cake.",
             "constructed": true,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -69353,7 +69353,7 @@
           {
             "id": "L4-05-check-5",
             "type": "MeaningChoice",
-            "answer": "This is a cat.",
+            "answer": "This is my bag.",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -71469,7 +71469,7 @@
             "id": "L4-07-check-3",
             "type": "MeaningChoice",
             "target": "go",
-            "answer": "I have a pen.",
+            "answer": "I have a book and a bag.",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -71499,7 +71499,7 @@
             "id": "L4-07-check-4",
             "type": "SentenceOrder",
             "target": "to",
-            "answer": "We go to school.",
+            "answer": "We sit on a mat.",
             "constructed": true,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -71529,7 +71529,7 @@
             "id": "L4-07-check-5",
             "type": "MeaningChoice",
             "target": "have",
-            "answer": "I have a pen.",
+            "answer": "I like school.",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -74396,7 +74396,7 @@
             "id": "L4-10-check-2",
             "type": "SentenceOrder",
             "target": "said",
-            "answer": "Ali said, \"I like apples.\"",
+            "answer": "Ayesha said, \"Thank you.\"",
             "constructed": true,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -74426,7 +74426,7 @@
             "id": "L4-10-check-3",
             "type": "MeaningChoice",
             "target": "said",
-            "answer": "Ali said, \"I like apples.\"",
+            "answer": "Mum said, \"Here you are.\"",
             "constructed": false,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {
@@ -74456,7 +74456,7 @@
             "id": "L4-10-check-4",
             "type": "SentenceOrder",
             "target": "said",
-            "answer": "Ali said, \"I like apples.\"",
+            "answer": "Dad said, \"Hello!\"",
             "constructed": true,
             "optionPolicy": "Shuffle valid answer and independently reviewed foils at session creation; no answer-position bias.",
             "instruction": {

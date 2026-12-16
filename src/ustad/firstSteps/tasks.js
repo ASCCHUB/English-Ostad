@@ -76,6 +76,11 @@ function checkTask(l,a,q,i){
 }
 export function compileLesson(l){
  const tasks=[];const entries=unique([...l.content.wordIds,...l.content.trickyWordIds]);
+ // Lessons with no word list (stories, reviews) build words taken from their own sentences, never a stand-in like "cat".
+ const lessonText=[...(l.content.sentences||[]),...(l.content.story?.sentences||[])].join(' ').toLowerCase();
+ const buildable=entries.length?entries:unique(lessonText.split(/[^a-z']+/)).filter(id=>words[id]?.segments?.length>1);
+ // Each sentence activity in a lesson practises different sentences, so a lesson with five sentences uses them all.
+ const sentencePool=l.content.sentences.length?l.content.sentences:l.content.story?.sentences||[];let sentenceTurn=0;
  for(const a of l.activities){
   let block=[];
   switch(a.type){
@@ -97,9 +102,15 @@ export function compileLesson(l){
    case 'SoundContrast':block=a.content.pairs.slice(0,3).map((pair,i)=>{const answer=pair[i%2];return {...base(l,a,i,'choice',answer,{audioId:words[answer].audioId,audioText:answer,requiresDelivery:true,parentText:answer}),options:pair.map(w=>({id:w,text:w})),domain:'reading'};});break;
    // Every word is blended in practice before any check uses it.
    case 'BlendWord':{block=(a.content.wordIds||entries).map((id,i)=>({...base(l,a,i,'blend',null),wordId:id,requiredClips:(words[id]?.segments||[]).map(s=>gpcs[s].recordingId),graphemes:words[id]?.segments?.map(s=>gpcs[s].spelling)||[...textFor(id)]}));break;}
-   case 'TileBuilder':case 'IndependentBuild':block=(entries.length?entries:['cat']).slice(0,2).map((id,i)=>wordBuild(l,a,i,id));break;
-   case 'MissingLetter':block=entries.slice(0,2).map((id,i)=>{const w=words[id],parts=w.segments?.filter(s=>!s.includes('_')).map(s=>gpcs[s].spelling)||[...w.text],answer=parts[0];return {...base(l,a,i,'choice',answer,{text:'',mask:['_',...parts.slice(1)].join(''),audioId:w.audioId,audioText:w.text,requiresDelivery:true,parentText:w.text}),options:unique([answer,'s','a','t']).slice(0,3).map(text=>({id:text,text}))};});break;
-   case 'SentenceOrder':case 'SentenceBuild':block=(l.content.sentences.length?l.content.sentences:l.content.story?.sentences||[]).slice(0,2).map((s,i)=>sentenceBuild(l,a,i,s));break;
+   case 'TileBuilder':case 'IndependentBuild':block=(buildable.length?buildable:['cat']).slice(0,2).map((id,i)=>wordBuild(l,a,i,id));break;
+   case 'MissingLetter':{
+    // The first sound's letters are hidden and the rest of the word stays as written (so "cube" shows _ube, not _b).
+    // Wrong choices are other first sounds from this lesson, falling back to s, a, t.
+    const first=id=>{const w=words[id],seg=w.segments?.[0];return seg&&!gpcs[seg].spelling.includes('_')?gpcs[seg].spelling:w.text[0];};
+    const pool=(buildable.length?buildable:entries);
+    block=pool.slice(0,2).map((id,i)=>{const w=words[id],answer=first(id),foils=unique([...pool.map(first),'s','a','t']).filter(x=>x!==answer&&!w.text.startsWith(x)),opts=[answer,...foils.slice(0,2)];
+     return {...base(l,a,i,'choice',answer,{text:'',mask:'_'+w.text.slice(answer.length),audioId:w.audioId,audioText:w.text,requiresDelivery:true,parentText:w.text}),options:(i%2?opts.reverse():opts).map(text=>({id:text,text}))};});break;}
+   case 'SentenceOrder':case 'SentenceBuild':{const n=sentencePool.length,start=n>2?(sentenceTurn*2)%n:0;sentenceTurn++;block=(n>2?[sentencePool[start],sentencePool[(start+1)%n]]:sentencePool).map((s,i)=>sentenceBuild(l,a,i,s));break;}
    case 'WordPictureMatch':case 'PictureSentenceMatch':{const id=entries.find(w=>pictureFor(w));block=id?[pictureChoice(l,a,0,id)]:l.content.sentences.length?[sentenceBuild(l,a,0,l.content.sentences[0])]:[wordChoice(l,a,0,entries[0])];
     // No picture to match: the instruction must fit what the child actually does.
     if(!id){const other=course.lessons.flatMap(x=>x.activities).find(x=>x.type===(l.content.sentences.length?'SentenceBuild':'SoundContrast')).instruction;for(const t of block)Object.assign(t,{instructionPs:other.ps,instructionEn:other.enEditorialGloss,instructionAudio:other.psAudioId});}break;}

@@ -19,11 +19,11 @@ export const games=[
 
 // Planned next on the path. They show as "Coming soon" with no button until they have real content.
 export const upcoming=[
- {id:'word-builder',icon:'icon-word-builder',title:'Word Builder',filters:['words'],stage:'blending',skill:'Build short words from their sounds.'},
- {id:'missing-letter',icon:'icon-missing-letter',title:'Missing Letter',filters:['letters','words'],stage:'spelling',skill:'Find the letter that completes a word.'},
- {id:'picture-word',icon:'icon-picture-word',title:'Picture–Word Match',filters:['words'],stage:'words',skill:'Read a word and match it to its picture.'},
- {id:'sentence-builder',icon:'icon-sentence-builder',title:'Sentence Builder',ps:'جمله جوړونکی',filters:['sentences'],stage:'sentences',skill:'Put words in order to make sentences.'},
- {id:'story-detective',icon:'icon-story-detective',title:'Story Detective',ps:'د قیصې جاسوس',filters:['sentences'],stage:'sentences',skill:'Read a short story and find the details.'}
+ {id:'word-builder',icon:'icon-word-builder',title:'Word Builder',ps:'لفظ جوړونکی',skillPs:'له اوازونو نه لنډ لفظونه جوړ کړئ.',filters:['words'],stage:'blending',skill:'Build short words from their sounds.'},
+ {id:'missing-letter',icon:'icon-missing-letter',title:'Missing Letter',ps:'ورک ټکی',skillPs:'هغه ټکی پیدا کړئ چې لفظ پوره کوي.',filters:['letters','words'],stage:'spelling',skill:'Find the letter that completes a word.'},
+ {id:'picture-word',icon:'icon-picture-word',title:'Picture–Word Match',ps:'انځور او لفظ جوړول',skillPs:'لفظ ولولئ او له انځور سره یې جوړ کړئ.',filters:['words'],stage:'words',skill:'Read a word and match it to its picture.'},
+ {id:'sentence-builder',icon:'icon-sentence-builder',title:'Sentence Builder',ps:'جمله جوړونکی',skillPs:'لفظونه په ترتیب کېږدئ او جملې جوړې کړئ.',filters:['sentences'],stage:'sentences',skill:'Put words in order to make sentences.'},
+ {id:'story-detective',icon:'icon-story-detective',title:'Story Detective',ps:'د قیصې جاسوس',skillPs:'لنډه قیصه ولولئ او جزئیات یې پیدا کړئ.',filters:['sentences'],stage:'sentences',skill:'Read a short story and find the details.'}
 ];
 // The course sequence the games follow (Pashto drafts).
 export const pathStages=[
