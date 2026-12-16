@@ -11,7 +11,8 @@ matching class, or left off the map as a duplicate of a course lesson.
 | 2 | Level 2 (26 lessons) + 5 reading topic units | after Class 1 (lesson by lesson) |
 | 3 | Level 3 (28 lessons) + 5 reading topic units | after Class 2 |
 | 4 | Levels 4–5 (23 lessons) + 5 sentence topic units | after Class 3 |
-| 5–10 | Old adventure Classes 5–10, unchanged | after the 110-lesson course (or a grown-up unlocks, or the learner was placed there) |
+| 5 | Level 6, More sounds, longer words (20 lessons, added 2026-12-16; see [LEVEL-6.md](LEVEL-6.md)). Old adventure Class 5 (Confident Learner) is extra practice here | after Class 4 |
+| 6–10 | Old adventure Classes 6–10, unchanged | after the 130-lesson course (or a grown-up unlocks, or the learner was placed there) |
 
 ## Old content → new place
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0-design",
   "status": "pending_review",
-  "recordingCount": 964,
+  "recordingCount": 1120,
   "nonverbalAssets": [
     {
       "id": "gentle_chime",
@@ -24590,6 +24590,3912 @@
       "text": "the cat sat",
       "kind": "speech",
       "recordingNotes": "Read naturally, as a short phrase, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-5a7947a718e4",
+      "language": "en-GB",
+      "text": "/ɔːr/",
+      "kind": "pure_phoneme",
+      "recordingNotes": "Record pure sounds.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      },
+      "artistCue": "or as in fork, with the r sounded."
+    },
+    {
+      "id": "en-GB-ab0ced11252b",
+      "language": "en-GB",
+      "text": "/ɜːr/",
+      "kind": "pure_phoneme",
+      "recordingNotes": "Record pure sounds.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      },
+      "artistCue": "er as in her, with the r sounded."
+    },
+    {
+      "id": "en-GB-71fe08e41533",
+      "language": "en-GB",
+      "text": "/aʊ/",
+      "kind": "pure_phoneme",
+      "recordingNotes": "Record pure sounds.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      },
+      "artistCue": "ow as in cow."
+    },
+    {
+      "id": "en-GB-f9f6f92550d6",
+      "language": "en-GB",
+      "text": "/ɔɪ/",
+      "kind": "pure_phoneme",
+      "recordingNotes": "Record pure sounds.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      },
+      "artistCue": "oi as in coin."
+    },
+    {
+      "id": "en-GB-62399002284f",
+      "language": "en-GB",
+      "text": "/ɔː/",
+      "kind": "pure_phoneme",
+      "recordingNotes": "Record pure sounds.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      },
+      "artistCue": "aw as in saw."
+    },
+    {
+      "id": "en-GB-916710e02d88",
+      "language": "en-GB",
+      "text": "/t/ /d/ /ɪd/",
+      "kind": "pure_phoneme",
+      "recordingNotes": "Record pure sounds.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      },
+      "artistCue": "ed in jumped, played and landed: three ways to say it."
+    },
+    {
+      "id": "en-GB-89f2550bf42d",
+      "language": "en-GB",
+      "text": "day",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-d564c53314ae",
+      "language": "en-GB",
+      "text": "play",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-3a6aaadb83df",
+      "language": "en-GB",
+      "text": "say",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-84f737679c81",
+      "language": "en-GB",
+      "text": "way",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-10cc4a757bc7",
+      "language": "en-GB",
+      "text": "stay",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-85d43ffd7982",
+      "language": "en-GB",
+      "text": "tray",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-ce09dd5c7a63",
+      "language": "en-GB",
+      "text": "we play in the sun",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-aeea4999f2d5",
+      "language": "en-GB",
+      "text": "a cake on a tray",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-17a4748708dd",
+      "language": "en-GB",
+      "text": "sea",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-e4ab0be86264",
+      "language": "en-GB",
+      "text": "tea",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9d9aeff67ac2",
+      "language": "en-GB",
+      "text": "eat",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-ae3cad840d48",
+      "language": "en-GB",
+      "text": "read",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-576715a5900e",
+      "language": "en-GB",
+      "text": "meat",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-099971d11525",
+      "language": "en-GB",
+      "text": "I eat meat",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-4d5d5b2cae1d",
+      "language": "en-GB",
+      "text": "tea in a cup",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-1411d39d10f4",
+      "language": "en-GB",
+      "text": "night",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-8e426ffe7a3a",
+      "language": "en-GB",
+      "text": "light",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-b441ac198d1a",
+      "language": "en-GB",
+      "text": "high",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-f93c20f05a2e",
+      "language": "en-GB",
+      "text": "right",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-24660b773a16",
+      "language": "en-GB",
+      "text": "bright",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-5de3fb32e62c",
+      "language": "en-GB",
+      "text": "tight",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-eb8446621b32",
+      "language": "en-GB",
+      "text": "lit",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-d99c3857b426",
+      "language": "en-GB",
+      "text": "a light at night",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-f099b6deeb3b",
+      "language": "en-GB",
+      "text": "the moon is bright",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-acb90b96964c",
+      "language": "en-GB",
+      "text": "new",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-512049027e5e",
+      "language": "en-GB",
+      "text": "chew",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-996229be4ed6",
+      "language": "en-GB",
+      "text": "grew",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-e6832e87ddab",
+      "language": "en-GB",
+      "text": "flew",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-de0671398276",
+      "language": "en-GB",
+      "text": "blew",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-23df96d006dc",
+      "language": "en-GB",
+      "text": "drew",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-55d5822b7097",
+      "language": "en-GB",
+      "text": "I have a new book",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-51a869852077",
+      "language": "en-GB",
+      "text": "the kite flew up",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-1704cb96af52",
+      "language": "en-GB",
+      "text": "cube",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-2def9b7ed77a",
+      "language": "en-GB",
+      "text": "tube",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-b69573c25cd9",
+      "language": "en-GB",
+      "text": "flute",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-297fd0d89c1d",
+      "language": "en-GB",
+      "text": "rule",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-98b33ee16ad0",
+      "language": "en-GB",
+      "text": "a red cube",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-ce1700806712",
+      "language": "en-GB",
+      "text": "a cube in a tube",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-56a1c291b8fb",
+      "language": "en-GB",
+      "text": "fork",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-368cf7a9d0b1",
+      "language": "en-GB",
+      "text": "corn",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-fb2eacace0f6",
+      "language": "en-GB",
+      "text": "sport",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-c71dc7d38a56",
+      "language": "en-GB",
+      "text": "storm",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-a3435c718520",
+      "language": "en-GB",
+      "text": "short",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-b638d2e3bb49",
+      "language": "en-GB",
+      "text": "torch",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-4e14c50b9434",
+      "language": "en-GB",
+      "text": "shot",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-b6434472ffb2",
+      "language": "en-GB",
+      "text": "a fork on a plate",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-782bcbe0fb94",
+      "language": "en-GB",
+      "text": "a short storm",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-945552d1456e",
+      "language": "en-GB",
+      "text": "her",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-01e87d12e685",
+      "language": "en-GB",
+      "text": "girl",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-b169133ddad1",
+      "language": "en-GB",
+      "text": "bird",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-bea8b0f720d1",
+      "language": "en-GB",
+      "text": "first",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-34b3050bd4fa",
+      "language": "en-GB",
+      "text": "shirt",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-5562255ef0de",
+      "language": "en-GB",
+      "text": "burn",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-fa10c571d855",
+      "language": "en-GB",
+      "text": "turn",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-de732ad88892",
+      "language": "en-GB",
+      "text": "hurt",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-aac90f98a613",
+      "language": "en-GB",
+      "text": "hut",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-3e021ab8a426",
+      "language": "en-GB",
+      "text": "the girl has a red shirt",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-abad25ff28ff",
+      "language": "en-GB",
+      "text": "a bird in a tree",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9a381265e446",
+      "language": "en-GB",
+      "text": "it is her turn",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-a55d5cf8dfc1",
+      "language": "en-GB",
+      "text": "now",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-1a4d75412ffd",
+      "language": "en-GB",
+      "text": "how",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-fd0be4dafb22",
+      "language": "en-GB",
+      "text": "down",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9e31f17dad3b",
+      "language": "en-GB",
+      "text": "town",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-99393f8a6e06",
+      "language": "en-GB",
+      "text": "owl",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9d779d412d31",
+      "language": "en-GB",
+      "text": "a cow in the town",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9124fd58f768",
+      "language": "en-GB",
+      "text": "sit down now",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-29a6c083308b",
+      "language": "en-GB",
+      "text": "out",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-d819c51c8fb8",
+      "language": "en-GB",
+      "text": "loud",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-222fc9ffcd4e",
+      "language": "en-GB",
+      "text": "cloud",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-e81dd90edb62",
+      "language": "en-GB",
+      "text": "shout",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-79bf8677e82c",
+      "language": "en-GB",
+      "text": "mouth",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-2f1b1351ed87",
+      "language": "en-GB",
+      "text": "round",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9843bef702ee",
+      "language": "en-GB",
+      "text": "a big cloud",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-4f30ccb30cc0",
+      "language": "en-GB",
+      "text": "shout out loud",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-049ce165ddbb",
+      "language": "en-GB",
+      "text": "coin",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-013e88f57a19",
+      "language": "en-GB",
+      "text": "oil",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-4f44653c84ea",
+      "language": "en-GB",
+      "text": "boil",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-858ce8812aa9",
+      "language": "en-GB",
+      "text": "point",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-77c8c69d1ac0",
+      "language": "en-GB",
+      "text": "boy",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-61043c886d00",
+      "language": "en-GB",
+      "text": "toy",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-41fe289dad6f",
+      "language": "en-GB",
+      "text": "joy",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-36f3590a3d40",
+      "language": "en-GB",
+      "text": "for",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-4821dca9185f",
+      "language": "en-GB",
+      "text": "a toy for the boy",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-d1fefc2757ef",
+      "language": "en-GB",
+      "text": "a coin in my hand",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-3ad441a8d3a6",
+      "language": "en-GB",
+      "text": "saw",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-8e29eb15dbc4",
+      "language": "en-GB",
+      "text": "paw",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9b1924702901",
+      "language": "en-GB",
+      "text": "draw",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-598744bc202c",
+      "language": "en-GB",
+      "text": "straw",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-ae59c48c4eb6",
+      "language": "en-GB",
+      "text": "yawn",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9ab4a39cd8b9",
+      "language": "en-GB",
+      "text": "claw",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-449b05570dd1",
+      "language": "en-GB",
+      "text": "I saw a cat",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-1c5bda323469",
+      "language": "en-GB",
+      "text": "draw a big cat",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-e0eb15a9a70c",
+      "language": "en-GB",
+      "text": "when",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-ff89738b697a",
+      "language": "en-GB",
+      "text": "which",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-57e4636d6b33",
+      "language": "en-GB",
+      "text": "whip",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-801c216830ab",
+      "language": "en-GB",
+      "text": "wheel",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-a1b79495692b",
+      "language": "en-GB",
+      "text": "phone",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-08f5ec2c8e29",
+      "language": "en-GB",
+      "text": "graph",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-3a757044068e",
+      "language": "en-GB",
+      "text": "dolphin",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-6664553f233a",
+      "language": "en-GB",
+      "text": "which is my phone?",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-a1c0b642e053",
+      "language": "en-GB",
+      "text": "a wheel on a bus",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-1e161b4a4b55",
+      "language": "en-GB",
+      "text": "ice",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-aa23d1ad42a2",
+      "language": "en-GB",
+      "text": "face",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-ce8c5526e352",
+      "language": "en-GB",
+      "text": "race",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-ad0c4cc0d149",
+      "language": "en-GB",
+      "text": "nice",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-68997f78b19b",
+      "language": "en-GB",
+      "text": "mice",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-d18173607233",
+      "language": "en-GB",
+      "text": "cage",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9a933ea65b31",
+      "language": "en-GB",
+      "text": "page",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-dad9080cb9f9",
+      "language": "en-GB",
+      "text": "gem",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-b29c517d7467",
+      "language": "en-GB",
+      "text": "a nice face",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-9a9b756bfc6c",
+      "language": "en-GB",
+      "text": "mice in a cage",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-51bf72fd338f",
+      "language": "en-GB",
+      "text": "jumped",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-875c7f8c4e4b",
+      "language": "en-GB",
+      "text": "helped",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-0123a8da73d9",
+      "language": "en-GB",
+      "text": "played",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-b0b18f8e0aa7",
+      "language": "en-GB",
+      "text": "rained",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-07d8859dfeae",
+      "language": "en-GB",
+      "text": "landed",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-49d86d337fab",
+      "language": "en-GB",
+      "text": "melted",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-cf483fc3c2b1",
+      "language": "en-GB",
+      "text": "I jumped up",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-96a9a9b19b52",
+      "language": "en-GB",
+      "text": "Dad helped me",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-421ed3895cd9",
+      "language": "en-GB",
+      "text": "it rained",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-5fcdfcba1d47",
+      "language": "en-GB",
+      "text": "jumping",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-0fcf739d1a9e",
+      "language": "en-GB",
+      "text": "playing",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-c3381c7ebd9b",
+      "language": "en-GB",
+      "text": "reading",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-2af3cfb3e596",
+      "language": "en-GB",
+      "text": "eating",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-53861c269ff6",
+      "language": "en-GB",
+      "text": "sleeping",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-94ff8f807871",
+      "language": "en-GB",
+      "text": "singing",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-3b8f3889fb3b",
+      "language": "en-GB",
+      "text": "Ali is jumping",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-6b368a31e9d0",
+      "language": "en-GB",
+      "text": "Ayesha is reading",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-996a86eed340",
+      "language": "en-GB",
+      "text": "we are singing",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-f306f92c8068",
+      "language": "en-GB",
+      "text": "sunset",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-e34b045a9928",
+      "language": "en-GB",
+      "text": "picnic",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-e49e725b012b",
+      "language": "en-GB",
+      "text": "bedroom",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-5516d42c83f0",
+      "language": "en-GB",
+      "text": "windmill",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-b3e48000c098",
+      "language": "en-GB",
+      "text": "popcorn",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-d94c69960d32",
+      "language": "en-GB",
+      "text": "laptop",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-087256922f44",
+      "language": "en-GB",
+      "text": "a picnic at sunset",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-cf5368a6a02c",
+      "language": "en-GB",
+      "text": "popcorn in a dish",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-f0e84fafd431",
+      "language": "en-GB",
+      "text": "It is a hot day.",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-253415a76ca5",
+      "language": "en-GB",
+      "text": "Ali and Ayesha play in the park.",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-36a2394e6342",
+      "language": "en-GB",
+      "text": "Ayesha has a kite.",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-85c14aa9120f",
+      "language": "en-GB",
+      "text": "The kite flew up high.",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-44dd27d3b9cc",
+      "language": "en-GB",
+      "text": "Then it is night.",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-f006418cc0d0",
+      "language": "en-GB",
+      "text": "The moon is bright.",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-a1d8af5dc665",
+      "language": "en-GB",
+      "text": "We go home and eat.",
+      "kind": "speech",
+      "recordingNotes": "Read naturally, as a short phrase or sentence, not word by word.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-c0f0ead1baea",
+      "language": "ps-PK",
+      "text": "عایشه سره څه دي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-b6a609bdbbe9",
+      "language": "en-GB",
+      "text": "Where did the kite go?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-8d05439994ff",
+      "language": "ps-PK",
+      "text": "پتنګ چرته لاړ؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-4ae078f5b69b",
+      "language": "en-GB",
+      "text": "or",
+      "kind": "speech",
+      "recordingNotes": "Clear, warm, unhurried.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-8e1a6e8e4048",
+      "language": "en-GB",
+      "text": "Is it day or night at the end?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-fb56af4cabe7",
+      "language": "ps-PK",
+      "text": "په اخر کې ورځ ده که شپه؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
       "file": null,
       "alignmentFile": null,
       "recordingStatus": "pending_recording",

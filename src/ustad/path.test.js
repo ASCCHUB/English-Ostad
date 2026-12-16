@@ -23,11 +23,11 @@ test('every question has one correct answer and tiles rebuild the answer',()=>{
   if(a.type==='listen')for(const w of a.words)assert.ok(a.choices.includes(w));
  }
 });
-test('old Classes 1–4 are open extra practice; Class 5 waits for the course, then unlocks in order',()=>{
- const first5=pathLessons.findIndex(l=>l.classIndex===4);
+test('old Classes 1–5 are open extra practice; Class 6 waits for the course, then unlocks in order',()=>{
+ const first5=pathLessons.findIndex(l=>l.classIndex===5);
  let p=learner(),state=pathState(p);
- assert.ok(state.slice(0,first5).every(l=>l.status==='open'&&l.extra),'old Class 1–4 lessons are extra practice');
- assert.ok(state.slice(first5).every(l=>l.status==='later'),'Class 5 onward waits for the 110-lesson course');assert.equal(canOpen(state[first5]),false);
+ assert.ok(state.slice(0,first5).every(l=>l.status==='open'&&l.extra),'old Class 1–5 lessons are extra practice');
+ assert.ok(state.slice(first5).every(l=>l.status==='later'),'Class 6 onward waits for the 130-lesson course');assert.equal(canOpen(state[first5]),false);
  p={...p,firstSteps:{mastered:Object.fromEntries(outlineLessons.map(l=>[l.id,{}]))}};state=pathState(p);
  assert.deepEqual(state.slice(first5,first5+3).map(l=>l.status),['current','next','later']);
  p=finish(p,pathLessons[first5]);state=pathState(p);
