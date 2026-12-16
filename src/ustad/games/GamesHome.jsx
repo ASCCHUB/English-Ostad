@@ -1,5 +1,6 @@
 import {useState} from 'react';
 import {Bi} from '../firstSteps/Bilingual.jsx';
+import {support} from '../supportCopy.js';
 import {artSvg} from './art.js';
 import {games,upcoming,pathStages,filters,bankInfo,gameIndex,ui} from './catalog.js';
 import {gameState,currentLevel,answeredCount,totalStars,unfinishedRound} from './progress.js';
@@ -37,17 +38,17 @@ export default function GamesHome({profile,go}){
    <Icon name={g.icon} lg/>
    <div className="gm-card-body">
     <Bi as="h3" en={g.title} ps={g.ps}/>
-    <p className="gm-card-skill" lang="en">{g.skill}</p>
-    <p className="gm-card-meta" lang="en">Level {g.level} of {bankInfo.levels} · Class {g.levelClass} · {g.questions} questions</p>
+    <Bi as="p" className="gm-card-skill" en={g.skill} ps={g.skillPs}/>
+    <Bi as="p" className="gm-card-meta" en={`Level ${g.level} of ${bankInfo.levels} · Class ${g.levelClass} · ${g.questions} questions`} ps={`کچه ${g.level} له ${bankInfo.levels} · ټولګی ${g.levelClass} · ${g.questions} پوښتنې`}/>
     <span className="gm-bar" aria-label={`${g.done} of ${g.questions} questions done`}><span style={{width:`${Math.round(g.done/g.questions*100)}%`}}/></span>
     <p className="gm-card-progress" lang="en">{g.done} of {g.questions} done · ★ {g.stars}</p>
    </div>
    <button className="gm-btn gm-primary" onClick={()=>go('game-play',gameIndex(g.id)+(g.state.current?5:0))}>{g.started?<Bi en="Continue" ps={ui.continuePlaying}/>:<Bi en="Play" ps="لوبه وکړئ"/>}</button>
   </article>)}</div>
-  {soon.length>0&&<><h2 className="gm-sub" lang="en">Coming soon</h2><div className="gm-cards gm-soon">{soon.map(u=><article key={u.id} className="gm-card gm-card-soon" aria-label={`${u.title}, coming soon`}>
-   <Icon name={u.icon} lg/><div className="gm-card-body"><Bi as="h3" en={u.title} ps={u.ps}/><p className="gm-card-skill" lang="en">{u.skill}</p></div><span className="gm-tag gm-tag-soon"><Bi en="Coming soon" ps={ui.upcoming}/></span></article>)}</div></>}
-  <section className="gm-path" aria-label="Learning path"><h2 className="gm-sub" lang="en">Your learning path</h2>
-   <ol>{pathStages.map(s=>{const here=[...games,...upcoming].filter(g=>g.stage===s.id);return <li key={s.id}><Bi as="b" en={s.en} ps={s.ps}/><small lang="en">{here.map(g=>g.title+(games.includes(g)?'':' (soon)')).join(', ')||'Course lessons'}</small></li>;})}</ol>
+  {soon.length>0&&<><Bi as="h2" className="gm-sub" en="Coming soon" ps="ژر راځي"/><div className="gm-cards gm-soon">{soon.map(u=><article key={u.id} className="gm-card gm-card-soon" aria-label={`${u.title}, coming soon`}>
+   <Icon name={u.icon} lg/><div className="gm-card-body"><Bi as="h3" en={u.title} ps={u.ps}/><Bi as="p" className="gm-card-skill" en={u.skill} ps={u.skillPs}/></div><span className="gm-tag gm-tag-soon"><Bi en="Coming soon" ps={ui.upcoming}/></span></article>)}</div></>}
+  <section className="gm-path" aria-label="Learning path"><Bi as="h2" className="gm-sub" en="Your learning path" ps="ستاسو د زده کړې لار"/>
+   <ol>{pathStages.map(s=>{const here=[...games,...upcoming].filter(g=>g.stage===s.id);return <li key={s.id}><Bi as="b" en={s.en} ps={s.ps}/><Bi as="small" en={here.map(g=>g.title+(games.includes(g)?'':' (soon)')).join(', ')||'Course lessons'} ps={here.map(g=>(g.ps||g.title)+(games.includes(g)?'':' (ژر)')).join('، ')||'د کورس درسونه'} ur={here.map(g=>(support(g.title)?.ur||g.title)+(games.includes(g)?'':' (جلد)')).join('، ')||'کورس کے اسباق'}/></li>;})}</ol>
   </section>
   {extra.length>0&&<details className="gm-extra"><summary lang="en">Short class games ({extra.length})</summary><div className="gm-extra-list">{extra.map(g=><button key={g.id} onClick={()=>go(g.page,g.index)}><span lang="en">{g.title}</span><small lang="en">Class {g.classNumber} · {g.count} questions</small></button>)}</div></details>}
  </section>;
