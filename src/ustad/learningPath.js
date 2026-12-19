@@ -1,8 +1,9 @@
 import {lessonPreview} from './lessonPreview.js';
-// One learning path of 10 classes (approved 2026-10-28; Level 6 added 2026-12-16).
-//  Classes 1–5 are the 130-lesson First Steps course: Class 1 = Level 1, Class 2 = Level 2, Class 3 = Level 3,
-//  Class 4 = Levels 4–5, Class 5 = Level 6 (more sounds, longer words). The old adventure Class 5 (Confident
-//  Learner) is extra practice inside Class 5. Classes 6–10 are the earlier adventure classes and open after Class 5.
+// One learning path of 10 classes (approved 2026-10-28; Level 6 added 2026-12-16; Levels 7–10 added 2026-12-19).
+//  Classes 1–9 are the 210-lesson First Steps course: Class 1 = Level 1, Class 2 = Level 2, Class 3 = Level 3,
+//  Class 4 = Levels 4–5, Class 5 = Level 6, Class 6 = Level 7 (spellings and tricky words), Class 7 = Level 8
+//  (sentences and paragraphs), Class 8 = Level 9 (everyday topics), Class 9 = Level 10 (longer reading and writing).
+//  The old adventure Classes 1–9 are extra practice. Class 10 is the last adventure class and opens after Class 9.
 //  Old Class 1–4 units and the old separate sections are not deleted: they appear as extra practice inside the
 //  matching class (or are left out as duplicates of a course lesson), and topics have their own library.
 import {course,words as courseWords,gpcs} from './firstSteps/tasks.js';
@@ -100,12 +101,12 @@ export const topicUnitById=Object.fromEntries(topicUnits.map(u=>[u.id,u]));
 export const topicWord=(topicId,en)=>topicById[topicId]?.words.find(w=>w.en===en)||vocabulary.find(w=>w.en===en)||{en,ps:''};
 
 // ---------- The 10 classes ----------
-const coursePs=['ټکي او اوازونه','اوازونه او لفظونه','د لفظونو لیکل','جملې او قیصې','نور اوازونه، اوږده لفظونه'];
+const coursePs=['ټکي او اوازونه','اوازونه او لفظونه','د لفظونو لیکل','جملې او قیصې','نور اوازونه، اوږده لفظونه','نور هجې او ګران لفظونه','جملې او لنډې پاراګرافونه','د ورځې موضوعګانې','اوږده لوستل او لیکل'];
 export const pathClasses=[
- ...[[1],[2],[3],[4,5],[6]].map((levels,i)=>({number:i+1,source:'course',levels,
+ ...[[1],[2],[3],[4,5],[6],[7],[8],[9],[10]].map((levels,i)=>({number:i+1,source:'course',levels,
    en:i===3?'Sentences and stories':course.levels.find(l=>l.number===levels[0]).title,ps:coursePs[i],
    lessonIds:course.lessons.filter(l=>levels.includes(l.level)).map(l=>l.id)})),
- ...oldClasses.slice(5).map((c,i)=>({number:i+6,source:'adventure',classIndex:i+5,en:c.title,subtitle:c.subtitle,ps:''}))
+ ...oldClasses.slice(9).map((c,i)=>({number:i+10,source:'adventure',classIndex:i+9,en:c.title,subtitle:c.subtitle,ps:''}))
 ];
 // ---------- Games: each of the 25 belongs to one class (grammar games in Classes 6–10) ----------
 export const gamesByClass={1:['letter-hunt','sound-safari','feed-animal','number-adventure','fox'],2:['word-train'],3:['color-garden'],4:['sentence-builder','story-detective','everyday-english'],5:[],

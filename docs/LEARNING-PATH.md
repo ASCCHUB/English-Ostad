@@ -12,7 +12,11 @@ matching class, or left off the map as a duplicate of a course lesson.
 | 3 | Level 3 (28 lessons) + 5 reading topic units | after Class 2 |
 | 4 | Levels 4–5 (23 lessons) + 5 sentence topic units | after Class 3 |
 | 5 | Level 6, More sounds, longer words (20 lessons, added 2026-12-16; see [LEVEL-6.md](LEVEL-6.md)). Old adventure Class 5 (Confident Learner) is extra practice here | after Class 4 |
-| 6–10 | Old adventure Classes 6–10, unchanged | after the 130-lesson course (or a grown-up unlocks, or the learner was placed there) |
+| 6 | Level 7, More spellings and tricky words (20 lessons, added 2026-12-19; see [LEVELS-7-10.md](LEVELS-7-10.md)). Old adventure Class 6 is extra practice here | after Class 5 |
+| 7 | Level 8, Sentences and short paragraphs (21 lessons). Old adventure Class 7 is extra practice here | after Class 6 |
+| 8 | Level 9, Everyday topics (20 lessons). Old adventure Class 8 is extra practice here | after Class 7 |
+| 9 | Level 10, Longer reading and writing, ending with a final reading test (19 lessons). Old adventure Class 9 is extra practice here | after Class 8 |
+| 10 | Old adventure Class 10, unchanged | after the 210-lesson course (or a grown-up unlocks, or the learner was placed there) |
 
 ## Old content → new place
 

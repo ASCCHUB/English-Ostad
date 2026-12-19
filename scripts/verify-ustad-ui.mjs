@@ -133,14 +133,14 @@ try{
   const newcomer={...learner,adventure:{...base,events:{}}},trail=renderToStaticMarkup(createElement(path.AdventureMap,{profile:newcomer,language,go:noop}));
   assert.equal((trail.match(/class="trail-node /g)||[]).length,pathLessons.length);
   // One learning path: old Class 1–5 lessons are open extra practice; Class 6 onward waits for the 130-lesson course.
-  assert.ok((trail.match(/node-current/g)||[]).length<=1);assert.equal((trail.match(/class="trail-node status-later/g)||[]).length,pathLessons.filter(l=>l.classIndex>=5).length);
+  assert.ok((trail.match(/node-current/g)||[]).length<=1);assert.equal((trail.match(/class="trail-node status-later/g)||[]).length,pathLessons.filter(l=>l.classIndex>=9).length);
   assert.ok(trail.includes('class="trail-line"')&&!trail.includes('reveal-ready')&&!trail.includes('node-unlocking'));
   for(const lesson of pathLessons)for(let step=0;step<lesson.activities.length;step++){
    const profile={...learner,adventure:{...learner.adventure,pathResume:{lesson:lesson.id,step}}};
    const html=renderToStaticMarkup(createElement(path.PathLesson,{index:lesson.index,profile,language,onEvent:noop,onSettings:noop,onBreak:noop,go:noop}));
    assert.ok(html.includes(`STEP ${step+1} OF ${lesson.activities.length}`),`${lesson.id} step ${step}`);
   }
-  const locked=renderToStaticMarkup(createElement(path.PathLesson,{index:pathLessons.findIndex(l=>l.classIndex>=5)+1,profile:{...learner,adventure:{...base,events:{}}},language,onEvent:noop,onSettings:noop,onBreak:noop,go:noop}));
+  const locked=renderToStaticMarkup(createElement(path.PathLesson,{index:pathLessons.findIndex(l=>l.classIndex>=9)+1,profile:{...learner,adventure:{...base,events:{}}},language,onEvent:noop,onSettings:noop,onBreak:noop,go:noop}));
   assert.ok(locked.includes('This adventure unlocks later'));
  }
  console.log(`Learning path: ${pathLessons.length} lessons and every activity step render; locked lessons stay locked.`);
