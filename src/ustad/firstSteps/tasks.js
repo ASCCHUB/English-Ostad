@@ -78,7 +78,8 @@ export function compileLesson(l){
  const tasks=[];const entries=unique([...l.content.wordIds,...l.content.trickyWordIds]);
  // Lessons with no word list (stories, reviews) build words taken from their own sentences, never a stand-in like "cat".
  const lessonText=[...(l.content.sentences||[]),...(l.content.story?.sentences||[])].join(' ').toLowerCase();
- const buildable=entries.length?entries:unique(lessonText.split(/[^a-z']+/)).filter(id=>words[id]?.segments?.length>1);
+ const storyWords=unique(lessonText.split(/[^a-z']+/)).filter(id=>words[id]?.segments?.length>1&&readable(l,id));
+ const buildable=!entries.length?storyWords:l.content.story&&entries.length<6?unique([...entries,...storyWords]).slice(0,6):entries;
  // Each sentence activity in a lesson practises different sentences, so a lesson with five sentences uses them all.
  const sentencePool=l.content.sentences.length?l.content.sentences:l.content.story?.sentences||[];let sentenceTurn=0;
  for(const a of l.activities){
@@ -87,10 +88,10 @@ export function compileLesson(l){
    case 'CharacterExample':case 'GuidedListen':case 'TrickyWordMap':block=[{...base(l,a,0,a.type==='GuidedListen'?'vocab':'observe',null),model:true,letters:l.content.letters,newGpcs:l.content.newGpcIds,words:entries,requiredClips:a.type==='GuidedListen'?entries.map(id=>words[id].audioId):[],sentences:l.content.sentences,oralPicture:l.content.letters.length?course.alphabet.find(x=>x.lower===l.content.letters[1]).picture:null,reviewLetters:l.content.reviewOf}];if(a.type==='GuidedListen'&&!entries.length)block[0].mode='observe';break;
    case 'LetterTap':{const letters=l.content.letters.length?[l.content.letters[1]]:l.content.reviewOf;block=letters.slice(0,3).map((c,i)=>({...base(l,a,i,'listen',null),letter:c,requiredClips:[course.alphabet.find(x=>x.lower===c).letterNameAudioId,gpcs[c==='q'?'qu':c].recordingId]}));break;}
    case 'MatchPairs':{const pair=l.content.letters.length?l.content.letters:[l.content.reviewOf[0]?.toUpperCase(),l.content.reviewOf[0]];block=[{...base(l,a,0,'build',pair,{text:''}),tokens:pair,domain:'letter_form'}];break;}
-   case 'FindLetter':{const c=l.content.letters[1]||l.content.reviewOf[0];block=[letterTask(l,a,0,c,'find'),letterTask(l,a,1,c,'case')];break;}
+   case 'FindLetter':{const list=l.content.letters[1]?[l.content.letters[1]]:l.content.reviewOf.slice(0,3);block=l.content.letters[1]?[letterTask(l,a,0,list[0],'find'),letterTask(l,a,1,list[0],'case'),letterTask(l,a,2,list[0],'name')]:list.flatMap((c,i)=>[letterTask(l,a,i*2,c,'find'),letterTask(l,a,i*2+1,c,'case')]);break;}
    case 'TraceLetter':block=[{...base(l,a,0,'trace',null),letter:l.content.letters[1]||l.content.reviewOf[0]}];break;
-   case 'InitialSoundPicture':{const letter=l.content.letters[1],id=a.content?.cue?.text||course.alphabet.find(x=>x.lower===letter).picture.text;block=[pictureChoice(l,a,0,id,true)];break;}
-   case 'SoundMatch':block=(a.content?.letters||l.content.reviewOf).slice(-3).slice(0,2).map((c,i)=>letterTask(l,a,i,c,'sound'));break;
+   case 'InitialSoundPicture':{const letter=l.content.letters[1],id=a.content?.cue?.text||course.alphabet.find(x=>x.lower===letter).picture.text;const more=(l.content.pictureWordIds||[]).filter(w=>w!==id&&String(w).startsWith(letter)&&pictureFor(w));block=[id,...more].slice(0,3).map((w,i)=>pictureChoice(l,a,i,w,true));break;}
+   case 'SoundMatch':block=(a.content?.letters||l.content.reviewOf).slice(-4).map((c,i)=>letterTask(l,a,i,c,'sound'));break;
    // Picture words for a letter: picture, English audio, Pashto meaning; the word is printed only once it is decodable.
    case 'PictureWords':block=[{...base(l,a,0,'vocab',null),cards:a.content.wordIds.map(id=>({id,audioId:words[id].audioId,ps:words[id].psMeaning||'',label:readable(l,id)?words[id].text:null})),requiredClips:a.content.wordIds.map(id=>words[id].audioId)}];break;
    // One say-it step per word (initial clusters list several: stop, spot, spin ...).
@@ -99,19 +100,19 @@ export function compileLesson(l){
    case 'ReadingDirection':block=[{...base(l,a,0,'observe',null),pictures:a.content.pictures}];break;
    case 'Chant':block=[{...base(l,a,0,'observe',null),chant:a.content.text,audioId:a.content.audioId,actionEn:a.content.actionEn,actionPs:a.content.actionPs}];break;
    // Hear one word of a sound pair (pan / pen) and choose it.
-   case 'SoundContrast':block=a.content.pairs.slice(0,3).map((pair,i)=>{const answer=pair[i%2];return {...base(l,a,i,'choice',answer,{audioId:words[answer].audioId,audioText:answer,requiresDelivery:true,parentText:answer}),options:pair.map(w=>({id:w,text:w})),domain:'reading'};});break;
+   case 'SoundContrast':block=a.content.pairs.slice(0,4).map((pair,i)=>{const answer=pair[i%2];return {...base(l,a,i,'choice',answer,{audioId:words[answer].audioId,audioText:answer,requiresDelivery:true,parentText:answer}),options:pair.map(w=>({id:w,text:w})),domain:'reading'};});break;
    // Every word is blended in practice before any check uses it.
    case 'BlendWord':{block=(a.content.wordIds||entries).map((id,i)=>({...base(l,a,i,'blend',null),wordId:id,requiredClips:(words[id]?.segments||[]).map(s=>gpcs[s].recordingId),graphemes:words[id]?.segments?.map(s=>gpcs[s].spelling)||[...textFor(id)]}));break;}
-   case 'TileBuilder':case 'IndependentBuild':block=(buildable.length?buildable:['cat']).slice(0,2).map((id,i)=>wordBuild(l,a,i,id));break;
+   case 'TileBuilder':case 'IndependentBuild':block=(buildable.length?buildable:['cat']).slice(0,6).map((id,i)=>wordBuild(l,a,i,id));break;
    case 'MissingLetter':{
     // The first sound's letters are hidden and the rest of the word stays as written (so "cube" shows _ube, not _b).
     // Wrong choices are other first sounds from this lesson, falling back to s, a, t.
     const first=id=>{const w=words[id],seg=w.segments?.[0];return seg&&!gpcs[seg].spelling.includes('_')?gpcs[seg].spelling:w.text[0];};
     const pool=(buildable.length?buildable:entries);
-    block=pool.slice(0,2).map((id,i)=>{const w=words[id],answer=first(id),foils=unique([...pool.map(first),'s','a','t']).filter(x=>x!==answer&&!w.text.startsWith(x)),opts=[answer,...foils.slice(0,2)];
+    block=pool.slice(0,6).map((id,i)=>{const w=words[id],answer=first(id),foils=unique([...pool.map(first),'s','a','t']).filter(x=>x!==answer&&!w.text.startsWith(x)),opts=[answer,...foils.slice(0,2)];
      return {...base(l,a,i,'choice',answer,{text:'',mask:'_'+w.text.slice(answer.length),audioId:w.audioId,audioText:w.text,requiresDelivery:true,parentText:w.text}),options:(i%2?opts.reverse():opts).map(text=>({id:text,text}))};});break;}
-   case 'SentenceOrder':case 'SentenceBuild':{const n=sentencePool.length,start=n>2?(sentenceTurn*2)%n:0;sentenceTurn++;block=(n>2?[sentencePool[start],sentencePool[(start+1)%n]]:sentencePool).map((s,i)=>sentenceBuild(l,a,i,s));break;}
-   case 'WordPictureMatch':case 'PictureSentenceMatch':{const id=entries.find(w=>pictureFor(w));block=id?[pictureChoice(l,a,0,id)]:l.content.sentences.length?[sentenceBuild(l,a,0,l.content.sentences[0])]:[wordChoice(l,a,0,entries[0])];
+   case 'SentenceOrder':case 'SentenceBuild':{const n=sentencePool.length,take=Math.min(4,n),start=n>take?(sentenceTurn*take)%n:0;sentenceTurn++;block=Array.from({length:take},(_,i)=>sentencePool[(start+i)%n]).map((s,i)=>sentenceBuild(l,a,i,s));break;}
+   case 'WordPictureMatch':case 'PictureSentenceMatch':{const id=entries.find(w=>pictureFor(w));block=id?entries.filter(w=>pictureFor(w)).slice(0,4).map((w,i)=>pictureChoice(l,a,i,w)):l.content.sentences.length?[sentenceBuild(l,a,0,l.content.sentences[0])]:[wordChoice(l,a,0,entries[0])];
     // No picture to match: the instruction must fit what the child actually does.
     if(!id){const other=course.lessons.flatMap(x=>x.activities).find(x=>x.type===(l.content.sentences.length?'SentenceBuild':'SoundContrast')).instruction;for(const t of block)Object.assign(t,{instructionPs:other.ps,instructionEn:other.enEditorialGloss,instructionAudio:other.psAudioId});}break;}
    case 'ChangeOneLetter':block=a.content.chain.slice(1).map((id,i)=>({...wordBuild(l,a,i,id),previousWord:a.content.chain[i]}));break;
