@@ -93,6 +93,22 @@ function dictation(l,buildable,sentences){
   sentences.filter(x=>englishClip(x)).slice(0,2).forEach((text,i)=>{const t=sentenceBuild(l,sa,i,text),audio=englishClip(text);t.cue={text:'',audioId:audio,audioText:text,requiresDelivery:true,parentText:text};t.pool=[...t.tokens,...wrongWords(l,t.tokens,2,l.id+text)];t.dictation=true;out.push(t);});}
  return out;
 }
+// Review: every lesson opens with quick questions on earlier lessons, spaced out (1, 3 and 10 lessons back),
+// two from each: hear a word and choose it, then build it (letter lessons: a letter's sound, then find the letter).
+const instructionOf=type=>course.lessons.flatMap(l=>l.activities).find(a=>a.type===type).instruction;
+function review(l){
+ const at=lessonIndex(l),out=[],a={id:`${l.id}-review`,type:'Review',instruction:instructionOf('SoundContrast')},n=()=>out.length;
+ const use=(t,type)=>{const ins=instructionOf(type);Object.assign(t,{instructionPs:ins.ps,instructionEn:ins.enEditorialGloss,instructionAudio:ins.psAudioId,review:true});out.push(t);};
+ const used=new Set();
+ const fromLesson=src=>{
+  const ws=src.content.wordIds.filter(id=>readable(l,id)&&words[id]?.segments?.length>1&&!used.has(id));
+  if(ws.length){const id=ws[at%ws.length],id2=ws.length>1?ws[(at+1)%ws.length]:id;used.add(id);used.add(id2);use(wordChoice(l,a,n(),id),'SoundContrast');use(wordBuild(l,a,n(),id2),'TileBuilder');return true;}
+  const c=src.content.letters[1];if(c&&gpcs[toGpc(c)]&&!used.has(c)){used.add(c);use(letterTask(l,a,n(),c,'sound'),'SoundMatch');use(letterTask(l,a,n(),c,'find'),'FindLetter');return true;}
+  const ss=(src.content.sentences||[]).filter(x=>!used.has(x));if(ss.length){const x=ss[at%ss.length];used.add(x);use(sentenceBuild(l,a,n(),x),'SentenceBuild');return true;}
+  return false;};
+ for(const back of [1,3,10])for(let k=back;k<back+3&&at-k>=0;k++)if(fromLesson(course.lessons[at-k]))break;
+ return out;
+}
 export function compileLesson(l){
  const tasks=[];const entries=unique([...l.content.wordIds,...l.content.trickyWordIds]);
  // Lessons with no word list (stories, reviews) build words taken from their own sentences, never a stand-in like "cat".
@@ -142,6 +158,7 @@ export function compileLesson(l){
    case 'Celebration':block=[{...base(l,a,0,'celebrate',null),achievement:l.achievement,enTarget:l.content.letters[0]||l.content.sentences[0]||l.content.story?.sentences[0]||textFor(entries[0]||'')}];break;
    default:throw Error('Unsupported course activity '+a.type);
   }
+  if(a===l.activities[0])block=[...block,...review(l)];
   for(const task of block){task.hintPs=task.domain==='spelling'?'لفظ بیا واورئ. د هر اواز لپاره سم ټکی غوره کړئ.':task.domain?.startsWith('letter')?'د ټکي شکل او اواز بیا وګورئ.':task.domain==='sentence'||task.domain==='sentence_conventions'?'د جملې اول، د لفظونو ترمنځ ځایونه او د اخر ټکی وګورئ.':'تصویر او د قیصې خبره بیا په یاد کړئ.';task.hintAudioId=Object.values(recordings).find(a=>a.language==='ps-PK'&&a.text===task.hintPs)?.id;if(task.model&&l.assessmentKind==='sentence_conventions')task.conventions=true;if(task.mode==='build'&&!task.pool){const foils=l.level===1?(task.tokens.length===2?similarLetters(task.tokens[1]).slice(0,2):['○','△']):task.sequence?[]:task.tokens.some(s=>s.length>2||/[.,?!]/.test(s))?candidates(l,'').slice(0,2).map(textFor):['s','a','n'];task.pool=[...task.tokens,...foils.filter(s=>!task.tokens.includes(s)).slice(0,2)];}}
   tasks.push(...block);
  }
