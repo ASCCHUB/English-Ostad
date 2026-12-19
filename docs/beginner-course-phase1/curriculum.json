@@ -75463,7 +75463,81 @@
               "reviewer": null,
               "signedAt": null
             }
-          }
+          },
+          "practiceQuestions": [
+            {
+              "question": "Who is happy?",
+              "questionAudioId": "en-GB-e6b544facd7b",
+              "answer": "Dad",
+              "psQuestion": "څوک خوشحاله دی؟",
+              "psAudioId": "ps-PK-b136ae41f80e",
+              "psStatus": "check",
+              "urQuestion": "کون خوش ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Who has a bag at the start?",
+              "questionAudioId": "en-GB-6d3c1104fa1a",
+              "answer": "Dad",
+              "psQuestion": "په شروع کې چا سره بکس دی؟",
+              "psAudioId": "ps-PK-01062e33dfca",
+              "psStatus": "check",
+              "urQuestion": "شروع میں کس کے پاس بیگ ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "What does Ali have at the end?",
+              "questionAudioId": "en-GB-80df17fc036e",
+              "answer": "the bag",
+              "psQuestion": "په اخر کې علي سره څه دي؟",
+              "psAudioId": "ps-PK-a1472164e7e7",
+              "psStatus": "check",
+              "urQuestion": "آخر میں علی کے پاس کیا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
+          ]
         },
         "dialogue": [],
         "reviewOf": []
@@ -75822,7 +75896,81 @@
                   "reviewer": null,
                   "signedAt": null
                 }
-              }
+              },
+              "practiceQuestions": [
+                {
+                  "question": "Who is happy?",
+                  "questionAudioId": "en-GB-e6b544facd7b",
+                  "answer": "Dad",
+                  "psQuestion": "څوک خوشحاله دی؟",
+                  "psAudioId": "ps-PK-b136ae41f80e",
+                  "psStatus": "check",
+                  "urQuestion": "کون خوش ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Who has a bag at the start?",
+                  "questionAudioId": "en-GB-6d3c1104fa1a",
+                  "answer": "Dad",
+                  "psQuestion": "په شروع کې چا سره بکس دی؟",
+                  "psAudioId": "ps-PK-01062e33dfca",
+                  "psStatus": "check",
+                  "urQuestion": "شروع میں کس کے پاس بیگ ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "What does Ali have at the end?",
+                  "questionAudioId": "en-GB-80df17fc036e",
+                  "answer": "the bag",
+                  "psQuestion": "په اخر کې علي سره څه دي؟",
+                  "psAudioId": "ps-PK-a1472164e7e7",
+                  "psStatus": "check",
+                  "urQuestion": "آخر میں علی کے پاس کیا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                }
+              ]
             },
             "alignmentStatus": "pending_recording",
             "highlightFromRecordedAlignmentOnly": true
@@ -76512,7 +76660,81 @@
               "reviewer": null,
               "signedAt": null
             }
-          }
+          },
+          "practiceQuestions": [
+            {
+              "question": "Who has a pen?",
+              "questionAudioId": "en-GB-3bf8a5d41a45",
+              "answer": "Ali",
+              "psQuestion": "چا سره قلم دی؟",
+              "psAudioId": "ps-PK-8c3a7f2aa798",
+              "psStatus": "check",
+              "urQuestion": "کس کے پاس قلم ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Where do we go?",
+              "questionAudioId": "en-GB-5687dac642d0",
+              "answer": "to school",
+              "psQuestion": "موږ چرته ځو؟",
+              "psAudioId": "ps-PK-921fe8addc7d",
+              "psStatus": "check",
+              "urQuestion": "ہم کہاں جاتے ہیں؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Where do Ali and Ayesha sit?",
+              "questionAudioId": "en-GB-64e5929029ba",
+              "answer": "at the desk",
+              "psQuestion": "علي او عایشه چرته کېني؟",
+              "psAudioId": "ps-PK-3b02018e96a3",
+              "psStatus": "check",
+              "urQuestion": "علی اور عائشہ کہاں بیٹھتے ہیں؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
+          ]
         },
         "dialogue": [],
         "reviewOf": []
@@ -76846,7 +77068,81 @@
                   "reviewer": null,
                   "signedAt": null
                 }
-              }
+              },
+              "practiceQuestions": [
+                {
+                  "question": "Who has a pen?",
+                  "questionAudioId": "en-GB-3bf8a5d41a45",
+                  "answer": "Ali",
+                  "psQuestion": "چا سره قلم دی؟",
+                  "psAudioId": "ps-PK-8c3a7f2aa798",
+                  "psStatus": "check",
+                  "urQuestion": "کس کے پاس قلم ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Where do we go?",
+                  "questionAudioId": "en-GB-5687dac642d0",
+                  "answer": "to school",
+                  "psQuestion": "موږ چرته ځو؟",
+                  "psAudioId": "ps-PK-921fe8addc7d",
+                  "psStatus": "check",
+                  "urQuestion": "ہم کہاں جاتے ہیں؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Where do Ali and Ayesha sit?",
+                  "questionAudioId": "en-GB-64e5929029ba",
+                  "answer": "at the desk",
+                  "psQuestion": "علي او عایشه چرته کېني؟",
+                  "psAudioId": "ps-PK-3b02018e96a3",
+                  "psStatus": "check",
+                  "urQuestion": "علی اور عائشہ کہاں بیٹھتے ہیں؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                }
+              ]
             },
             "alignmentStatus": "pending_recording",
             "highlightFromRecordedAlignmentOnly": true
@@ -77548,7 +77844,81 @@
               "reviewer": null,
               "signedAt": null
             }
-          }
+          },
+          "practiceQuestions": [
+            {
+              "question": "What does Ali like?",
+              "questionAudioId": "en-GB-3fc020a18d66",
+              "answer": "apples",
+              "psQuestion": "علي څه خوښوي؟",
+              "psAudioId": "ps-PK-1c451b616fe8",
+              "psStatus": "check",
+              "urQuestion": "علی کو کیا پسند ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Who has milk?",
+              "questionAudioId": "en-GB-7f7f7256f037",
+              "answer": "Ayesha",
+              "psQuestion": "چا سره شیدې دي؟",
+              "psAudioId": "ps-PK-446feb80e9e6",
+              "psStatus": "check",
+              "urQuestion": "کس کے پاس دودھ ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Who said, \"Here you are.\"?",
+              "questionAudioId": "en-GB-a28fd21b3e1c",
+              "answer": "Ayesha",
+              "psQuestion": "چا وویل: \"دا واخلئ\"؟",
+              "psAudioId": "ps-PK-95f9b88b8933",
+              "psStatus": "check",
+              "urQuestion": "کس نے کہا: \"یہ لیں\"؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
+          ]
         },
         "dialogue": [],
         "reviewOf": []
@@ -77897,7 +78267,81 @@
                   "reviewer": null,
                   "signedAt": null
                 }
-              }
+              },
+              "practiceQuestions": [
+                {
+                  "question": "What does Ali like?",
+                  "questionAudioId": "en-GB-3fc020a18d66",
+                  "answer": "apples",
+                  "psQuestion": "علي څه خوښوي؟",
+                  "psAudioId": "ps-PK-1c451b616fe8",
+                  "psStatus": "check",
+                  "urQuestion": "علی کو کیا پسند ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Who has milk?",
+                  "questionAudioId": "en-GB-7f7f7256f037",
+                  "answer": "Ayesha",
+                  "psQuestion": "چا سره شیدې دي؟",
+                  "psAudioId": "ps-PK-446feb80e9e6",
+                  "psStatus": "check",
+                  "urQuestion": "کس کے پاس دودھ ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Who said, \"Here you are.\"?",
+                  "questionAudioId": "en-GB-a28fd21b3e1c",
+                  "answer": "Ayesha",
+                  "psQuestion": "چا وویل: \"دا واخلئ\"؟",
+                  "psAudioId": "ps-PK-95f9b88b8933",
+                  "psStatus": "check",
+                  "urQuestion": "کس نے کہا: \"یہ لیں\"؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                }
+              ]
             },
             "alignmentStatus": "pending_recording",
             "highlightFromRecordedAlignmentOnly": true
@@ -78592,7 +79036,81 @@
               "reviewer": null,
               "signedAt": null
             }
-          }
+          },
+          "practiceQuestions": [
+            {
+              "question": "What is lost?",
+              "questionAudioId": "en-GB-efc1923cf839",
+              "answer": "the ball",
+              "psQuestion": "څه ورک دي؟",
+              "psAudioId": "ps-PK-96e8d897c422",
+              "psStatus": "check",
+              "urQuestion": "کیا گم ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Who has a box?",
+              "questionAudioId": "en-GB-853a01b4c223",
+              "answer": "Ayesha",
+              "psQuestion": "چا سره صندوق دی؟",
+              "psAudioId": "ps-PK-137dfbc91fd2",
+              "psStatus": "check",
+              "urQuestion": "کس کے پاس ڈبہ ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Is Ali sad at the start?",
+              "questionAudioId": "en-GB-e0ba6f823978",
+              "answer": "Yes",
+              "psQuestion": "آیا علي په شروع کې خفه دی؟",
+              "psAudioId": "ps-PK-b0a85a29b3e7",
+              "psStatus": "check",
+              "urQuestion": "کیا علی شروع میں اداس ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
+          ]
         },
         "dialogue": [],
         "reviewOf": []
@@ -78945,7 +79463,81 @@
                   "reviewer": null,
                   "signedAt": null
                 }
-              }
+              },
+              "practiceQuestions": [
+                {
+                  "question": "What is lost?",
+                  "questionAudioId": "en-GB-efc1923cf839",
+                  "answer": "the ball",
+                  "psQuestion": "څه ورک دي؟",
+                  "psAudioId": "ps-PK-96e8d897c422",
+                  "psStatus": "check",
+                  "urQuestion": "کیا گم ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Who has a box?",
+                  "questionAudioId": "en-GB-853a01b4c223",
+                  "answer": "Ayesha",
+                  "psQuestion": "چا سره صندوق دی؟",
+                  "psAudioId": "ps-PK-137dfbc91fd2",
+                  "psStatus": "check",
+                  "urQuestion": "کس کے پاس ڈبہ ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Is Ali sad at the start?",
+                  "questionAudioId": "en-GB-e0ba6f823978",
+                  "answer": "Yes",
+                  "psQuestion": "آیا علي په شروع کې خفه دی؟",
+                  "psAudioId": "ps-PK-b0a85a29b3e7",
+                  "psStatus": "check",
+                  "urQuestion": "کیا علی شروع میں اداس ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                }
+              ]
             },
             "alignmentStatus": "pending_recording",
             "highlightFromRecordedAlignmentOnly": true
@@ -79658,7 +80250,81 @@
               "reviewer": null,
               "signedAt": null
             }
-          }
+          },
+          "practiceQuestions": [
+            {
+              "question": "What does Ali have?",
+              "questionAudioId": "en-GB-b80ce1332276",
+              "answer": "milk",
+              "psQuestion": "علي سره څه دي؟",
+              "psAudioId": "ps-PK-d07dfd2c7d26",
+              "psStatus": "check",
+              "urQuestion": "علی کے پاس کیا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Where does Ali go first?",
+              "questionAudioId": "en-GB-7197a2eb9dc4",
+              "answer": "to school",
+              "psQuestion": "علي اول چرته ځي؟",
+              "psAudioId": "ps-PK-b06413b6a2ad",
+              "psStatus": "check",
+              "urQuestion": "علی پہلے کہاں جاتا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Where does Ali go at the end?",
+              "questionAudioId": "en-GB-352c6b3f3940",
+              "answer": "home",
+              "psQuestion": "علي په اخر کې چرته ځي؟",
+              "psAudioId": "ps-PK-3bb10ea9024a",
+              "psStatus": "check",
+              "urQuestion": "علی آخر میں کہاں جاتا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
+          ]
         },
         "dialogue": [],
         "reviewOf": []
@@ -80024,7 +80690,81 @@
                   "reviewer": null,
                   "signedAt": null
                 }
-              }
+              },
+              "practiceQuestions": [
+                {
+                  "question": "What does Ali have?",
+                  "questionAudioId": "en-GB-b80ce1332276",
+                  "answer": "milk",
+                  "psQuestion": "علي سره څه دي؟",
+                  "psAudioId": "ps-PK-d07dfd2c7d26",
+                  "psStatus": "check",
+                  "urQuestion": "علی کے پاس کیا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Where does Ali go first?",
+                  "questionAudioId": "en-GB-7197a2eb9dc4",
+                  "answer": "to school",
+                  "psQuestion": "علي اول چرته ځي؟",
+                  "psAudioId": "ps-PK-b06413b6a2ad",
+                  "psStatus": "check",
+                  "urQuestion": "علی پہلے کہاں جاتا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Where does Ali go at the end?",
+                  "questionAudioId": "en-GB-352c6b3f3940",
+                  "answer": "home",
+                  "psQuestion": "علي په اخر کې چرته ځي؟",
+                  "psAudioId": "ps-PK-3bb10ea9024a",
+                  "psStatus": "check",
+                  "urQuestion": "علی آخر میں کہاں جاتا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                }
+              ]
             },
             "alignmentStatus": "pending_recording",
             "highlightFromRecordedAlignmentOnly": true
@@ -80727,7 +81467,81 @@
               "reviewer": null,
               "signedAt": null
             }
-          }
+          },
+          "practiceQuestions": [
+            {
+              "question": "What does Ali have at the start?",
+              "questionAudioId": "en-GB-50723518e759",
+              "answer": "a book",
+              "psQuestion": "په شروع کې علي سره څه دي؟",
+              "psAudioId": "ps-PK-3f1e7d6513b6",
+              "psStatus": "check",
+              "urQuestion": "شروع میں علی کے پاس کیا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Who has a pen at the start?",
+              "questionAudioId": "en-GB-f3ad313abd55",
+              "answer": "Ayesha",
+              "psQuestion": "په شروع کې چا سره قلم دی؟",
+              "psAudioId": "ps-PK-fcd1c9c8273e",
+              "psStatus": "check",
+              "urQuestion": "شروع میں کس کے پاس قلم ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "What did Ali say first?",
+              "questionAudioId": "en-GB-7caabe39e276",
+              "answer": "A pen, please.",
+              "psQuestion": "علي اول څه وویل؟",
+              "psAudioId": "ps-PK-4088f0c4082b",
+              "psStatus": "check",
+              "urQuestion": "علی نے پہلے کیا کہا؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
+          ]
         },
         "dialogue": [
           [
@@ -81082,7 +81896,81 @@
                   "reviewer": null,
                   "signedAt": null
                 }
-              }
+              },
+              "practiceQuestions": [
+                {
+                  "question": "What does Ali have at the start?",
+                  "questionAudioId": "en-GB-50723518e759",
+                  "answer": "a book",
+                  "psQuestion": "په شروع کې علي سره څه دي؟",
+                  "psAudioId": "ps-PK-3f1e7d6513b6",
+                  "psStatus": "check",
+                  "urQuestion": "شروع میں علی کے پاس کیا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Who has a pen at the start?",
+                  "questionAudioId": "en-GB-f3ad313abd55",
+                  "answer": "Ayesha",
+                  "psQuestion": "په شروع کې چا سره قلم دی؟",
+                  "psAudioId": "ps-PK-fcd1c9c8273e",
+                  "psStatus": "check",
+                  "urQuestion": "شروع میں کس کے پاس قلم ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "What did Ali say first?",
+                  "questionAudioId": "en-GB-7caabe39e276",
+                  "answer": "A pen, please.",
+                  "psQuestion": "علي اول څه وویل؟",
+                  "psAudioId": "ps-PK-4088f0c4082b",
+                  "psStatus": "check",
+                  "urQuestion": "علی نے پہلے کیا کہا؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                }
+              ]
             },
             "alignmentStatus": "pending_recording",
             "highlightFromRecordedAlignmentOnly": true
@@ -81812,7 +82700,81 @@
               "reviewer": null,
               "signedAt": null
             }
-          }
+          },
+          "practiceQuestions": [
+            {
+              "question": "Where do we go?",
+              "questionAudioId": "en-GB-5687dac642d0",
+              "answer": "to the park",
+              "psQuestion": "موږ چرته ځو؟",
+              "psAudioId": "ps-PK-921fe8addc7d",
+              "psStatus": "check",
+              "urQuestion": "ہم کہاں جاتے ہیں؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "What does Ali have?",
+              "questionAudioId": "en-GB-b80ce1332276",
+              "answer": "bread",
+              "psQuestion": "علي سره څه دي؟",
+              "psAudioId": "ps-PK-d07dfd2c7d26",
+              "psStatus": "check",
+              "urQuestion": "علی کے پاس کیا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "What does Ali like?",
+              "questionAudioId": "en-GB-3fc020a18d66",
+              "answer": "apples",
+              "psQuestion": "علي څه خوښوي؟",
+              "psAudioId": "ps-PK-1c451b616fe8",
+              "psStatus": "check",
+              "urQuestion": "علی کو کیا پسند ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
+          ]
         },
         "dialogue": [],
         "reviewOf": []
@@ -82176,7 +83138,81 @@
                   "reviewer": null,
                   "signedAt": null
                 }
-              }
+              },
+              "practiceQuestions": [
+                {
+                  "question": "Where do we go?",
+                  "questionAudioId": "en-GB-5687dac642d0",
+                  "answer": "to the park",
+                  "psQuestion": "موږ چرته ځو؟",
+                  "psAudioId": "ps-PK-921fe8addc7d",
+                  "psStatus": "check",
+                  "urQuestion": "ہم کہاں جاتے ہیں؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "What does Ali have?",
+                  "questionAudioId": "en-GB-b80ce1332276",
+                  "answer": "bread",
+                  "psQuestion": "علي سره څه دي؟",
+                  "psAudioId": "ps-PK-d07dfd2c7d26",
+                  "psStatus": "check",
+                  "urQuestion": "علی کے پاس کیا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "What does Ali like?",
+                  "questionAudioId": "en-GB-3fc020a18d66",
+                  "answer": "apples",
+                  "psQuestion": "علي څه خوښوي؟",
+                  "psAudioId": "ps-PK-1c451b616fe8",
+                  "psStatus": "check",
+                  "urQuestion": "علی کو کیا پسند ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                }
+              ]
             },
             "alignmentStatus": "pending_recording",
             "highlightFromRecordedAlignmentOnly": true
@@ -82784,6 +83820,80 @@
               "brief": "I like the farm.",
               "asset": null
             }
+          ],
+          "practiceQuestions": [
+            {
+              "question": "Where do we go?",
+              "questionAudioId": "en-GB-5687dac642d0",
+              "answer": "to the farm",
+              "psQuestion": "موږ چرته ځو؟",
+              "psAudioId": "ps-PK-921fe8addc7d",
+              "psStatus": "check",
+              "urQuestion": "ہم کہاں جاتے ہیں؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "What can swim?",
+              "questionAudioId": "en-GB-7ea812ad4a62",
+              "answer": "the duck",
+              "psQuestion": "څه لامبو وهلی شي؟",
+              "psAudioId": "ps-PK-ce5a902d61eb",
+              "psStatus": "check",
+              "urQuestion": "کون تیر سکتا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Who has milk?",
+              "questionAudioId": "en-GB-7f7f7256f037",
+              "answer": "Dad",
+              "psQuestion": "چا سره شیدې دي؟",
+              "psAudioId": "ps-PK-446feb80e9e6",
+              "psStatus": "check",
+              "urQuestion": "کس کے پاس دودھ ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
           ]
         },
         "dialogue": [],
@@ -83045,6 +84155,80 @@
                   "id": "L5-08-scene-6",
                   "brief": "I like the farm.",
                   "asset": null
+                }
+              ],
+              "practiceQuestions": [
+                {
+                  "question": "Where do we go?",
+                  "questionAudioId": "en-GB-5687dac642d0",
+                  "answer": "to the farm",
+                  "psQuestion": "موږ چرته ځو؟",
+                  "psAudioId": "ps-PK-921fe8addc7d",
+                  "psStatus": "check",
+                  "urQuestion": "ہم کہاں جاتے ہیں؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "What can swim?",
+                  "questionAudioId": "en-GB-7ea812ad4a62",
+                  "answer": "the duck",
+                  "psQuestion": "څه لامبو وهلی شي؟",
+                  "psAudioId": "ps-PK-ce5a902d61eb",
+                  "psStatus": "check",
+                  "urQuestion": "کون تیر سکتا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Who has milk?",
+                  "questionAudioId": "en-GB-7f7f7256f037",
+                  "answer": "Dad",
+                  "psQuestion": "چا سره شیدې دي؟",
+                  "psAudioId": "ps-PK-446feb80e9e6",
+                  "psStatus": "check",
+                  "urQuestion": "کس کے پاس دودھ ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
                 }
               ]
             },
@@ -83654,6 +84838,80 @@
               "brief": "We go home.",
               "asset": null
             }
+          ],
+          "practiceQuestions": [
+            {
+              "question": "Is the sun hot?",
+              "questionAudioId": "en-GB-6b0a68c1b003",
+              "answer": "Yes",
+              "psQuestion": "آیا لمر ګرم دی؟",
+              "psAudioId": "ps-PK-f71b8dfee78c",
+              "psStatus": "check",
+              "urQuestion": "کیا دھوپ گرم ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "What does Ayesha have?",
+              "questionAudioId": "en-GB-6ff843581730",
+              "answer": "a hat",
+              "psQuestion": "عایشه سره څه دي؟",
+              "psAudioId": "ps-PK-c0f0ead1baea",
+              "psStatus": "check",
+              "urQuestion": "عائشہ کے پاس کیا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Where do we go at the end?",
+              "questionAudioId": "en-GB-bb7365f0ee68",
+              "answer": "home",
+              "psQuestion": "موږ په اخر کې چرته ځو؟",
+              "psAudioId": "ps-PK-e99658ee1ad4",
+              "psStatus": "check",
+              "urQuestion": "ہم آخر میں کہاں جاتے ہیں؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
           ]
         },
         "dialogue": [],
@@ -83915,6 +85173,80 @@
                   "id": "L5-09-scene-6",
                   "brief": "We go home.",
                   "asset": null
+                }
+              ],
+              "practiceQuestions": [
+                {
+                  "question": "Is the sun hot?",
+                  "questionAudioId": "en-GB-6b0a68c1b003",
+                  "answer": "Yes",
+                  "psQuestion": "آیا لمر ګرم دی؟",
+                  "psAudioId": "ps-PK-f71b8dfee78c",
+                  "psStatus": "check",
+                  "urQuestion": "کیا دھوپ گرم ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "What does Ayesha have?",
+                  "questionAudioId": "en-GB-6ff843581730",
+                  "answer": "a hat",
+                  "psQuestion": "عایشه سره څه دي؟",
+                  "psAudioId": "ps-PK-c0f0ead1baea",
+                  "psStatus": "check",
+                  "urQuestion": "عائشہ کے پاس کیا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Where do we go at the end?",
+                  "questionAudioId": "en-GB-bb7365f0ee68",
+                  "answer": "home",
+                  "psQuestion": "موږ په اخر کې چرته ځو؟",
+                  "psAudioId": "ps-PK-e99658ee1ad4",
+                  "psStatus": "check",
+                  "urQuestion": "ہم آخر میں کہاں جاتے ہیں؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
                 }
               ]
             },
@@ -84530,6 +85862,80 @@
               "brief": "Dad is happy.",
               "asset": null
             }
+          ],
+          "practiceQuestions": [
+            {
+              "question": "Where does Ali go?",
+              "questionAudioId": "en-GB-3abd0ca9d57f",
+              "answer": "to the farm",
+              "psQuestion": "علي چرته ځي؟",
+              "psAudioId": "ps-PK-a4b7cfef0b03",
+              "psStatus": "check",
+              "urQuestion": "علی کہاں جاتا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "What does Ali see?",
+              "questionAudioId": "en-GB-7d771082d702",
+              "answer": "a goat and a sheep",
+              "psQuestion": "علي څه ویني؟",
+              "psAudioId": "ps-PK-47c1125b13aa",
+              "psStatus": "check",
+              "urQuestion": "علی کیا دیکھتا ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Who said, \"Yes, I can.\"?",
+              "questionAudioId": "en-GB-1a22741e88a4",
+              "answer": "Ali",
+              "psQuestion": "چا وویل: \"هو، کولی شم\"؟",
+              "psAudioId": "ps-PK-51657d030994",
+              "psStatus": "check",
+              "urQuestion": "کس نے کہا: \"ہاں، میں کر سکتا ہوں\"؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
           ]
         },
         "dialogue": [],
@@ -84797,6 +86203,80 @@
                   "id": "L5-R1-scene-7",
                   "brief": "Dad is happy.",
                   "asset": null
+                }
+              ],
+              "practiceQuestions": [
+                {
+                  "question": "Where does Ali go?",
+                  "questionAudioId": "en-GB-3abd0ca9d57f",
+                  "answer": "to the farm",
+                  "psQuestion": "علي چرته ځي؟",
+                  "psAudioId": "ps-PK-a4b7cfef0b03",
+                  "psStatus": "check",
+                  "urQuestion": "علی کہاں جاتا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "What does Ali see?",
+                  "questionAudioId": "en-GB-7d771082d702",
+                  "answer": "a goat and a sheep",
+                  "psQuestion": "علي څه ویني؟",
+                  "psAudioId": "ps-PK-47c1125b13aa",
+                  "psStatus": "check",
+                  "urQuestion": "علی کیا دیکھتا ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Who said, \"Yes, I can.\"?",
+                  "questionAudioId": "en-GB-1a22741e88a4",
+                  "answer": "Ali",
+                  "psQuestion": "چا وویل: \"هو، کولی شم\"؟",
+                  "psAudioId": "ps-PK-51657d030994",
+                  "psStatus": "check",
+                  "urQuestion": "کس نے کہا: \"ہاں، میں کر سکتا ہوں\"؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
                 }
               ]
             },
@@ -99096,6 +100576,80 @@
                 }
               }
             }
+          ],
+          "practiceQuestions": [
+            {
+              "question": "Is it a hot day?",
+              "questionAudioId": "en-GB-4f5f96ab1d82",
+              "answer": "Yes",
+              "psQuestion": "آیا ګرمه ورځ ده؟",
+              "psAudioId": "ps-PK-ce5d4ac050c8",
+              "psStatus": "check",
+              "urQuestion": "کیا گرم دن ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "Where do Ali and Ayesha play?",
+              "questionAudioId": "en-GB-e179a477ebd1",
+              "answer": "in the park",
+              "psQuestion": "علي او عایشه چرته لوبې کوي؟",
+              "psAudioId": "ps-PK-9e5049397905",
+              "psStatus": "check",
+              "urQuestion": "علی اور عائشہ کہاں کھیلتے ہیں؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            },
+            {
+              "question": "What is bright?",
+              "questionAudioId": "en-GB-48b6ebf36dbc",
+              "answer": "the moon",
+              "psQuestion": "څه روښانه دي؟",
+              "psAudioId": "ps-PK-3cf4c66a0d52",
+              "psStatus": "check",
+              "urQuestion": "کیا روشن ہے؟",
+              "review": {
+                "status": "pending_review",
+                "english": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "pashto": {
+                  "reviewer": null,
+                  "signedAt": null
+                },
+                "phonics": {
+                  "reviewer": null,
+                  "signedAt": null
+                }
+              }
+            }
           ]
         },
         "dialogue": [],
@@ -99348,6 +100902,80 @@
                   "psQuestion": "په اخر کې ورځ ده که شپه؟",
                   "psAudioId": "ps-PK-fb56af4cabe7",
                   "psStatus": "check",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                }
+              ],
+              "practiceQuestions": [
+                {
+                  "question": "Is it a hot day?",
+                  "questionAudioId": "en-GB-4f5f96ab1d82",
+                  "answer": "Yes",
+                  "psQuestion": "آیا ګرمه ورځ ده؟",
+                  "psAudioId": "ps-PK-ce5d4ac050c8",
+                  "psStatus": "check",
+                  "urQuestion": "کیا گرم دن ہے؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "Where do Ali and Ayesha play?",
+                  "questionAudioId": "en-GB-e179a477ebd1",
+                  "answer": "in the park",
+                  "psQuestion": "علي او عایشه چرته لوبې کوي؟",
+                  "psAudioId": "ps-PK-9e5049397905",
+                  "psStatus": "check",
+                  "urQuestion": "علی اور عائشہ کہاں کھیلتے ہیں؟",
+                  "review": {
+                    "status": "pending_review",
+                    "english": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "pashto": {
+                      "reviewer": null,
+                      "signedAt": null
+                    },
+                    "phonics": {
+                      "reviewer": null,
+                      "signedAt": null
+                    }
+                  }
+                },
+                {
+                  "question": "What is bright?",
+                  "questionAudioId": "en-GB-48b6ebf36dbc",
+                  "answer": "the moon",
+                  "psQuestion": "څه روښانه دي؟",
+                  "psAudioId": "ps-PK-3cf4c66a0d52",
+                  "psStatus": "check",
+                  "urQuestion": "کیا روشن ہے؟",
                   "review": {
                     "status": "pending_review",
                     "english": {

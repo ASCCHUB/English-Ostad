@@ -28514,6 +28514,1256 @@
           "signedAt": null
         }
       }
+    },
+    {
+      "id": "en-GB-e6b544facd7b",
+      "language": "en-GB",
+      "text": "Who is happy?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-b136ae41f80e",
+      "language": "ps-PK",
+      "text": "څوک خوشحاله دی؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-6d3c1104fa1a",
+      "language": "en-GB",
+      "text": "Who has a bag at the start?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-01062e33dfca",
+      "language": "ps-PK",
+      "text": "په شروع کې چا سره بکس دی؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-80df17fc036e",
+      "language": "en-GB",
+      "text": "What does Ali have at the end?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-a1472164e7e7",
+      "language": "ps-PK",
+      "text": "په اخر کې علي سره څه دي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-3bf8a5d41a45",
+      "language": "en-GB",
+      "text": "Who has a pen?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-8c3a7f2aa798",
+      "language": "ps-PK",
+      "text": "چا سره قلم دی؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-5687dac642d0",
+      "language": "en-GB",
+      "text": "Where do we go?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-921fe8addc7d",
+      "language": "ps-PK",
+      "text": "موږ چرته ځو؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-3b02018e96a3",
+      "language": "ps-PK",
+      "text": "علي او عایشه چرته کېني؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-3fc020a18d66",
+      "language": "en-GB",
+      "text": "What does Ali like?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-1c451b616fe8",
+      "language": "ps-PK",
+      "text": "علي څه خوښوي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-7f7f7256f037",
+      "language": "en-GB",
+      "text": "Who has milk?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-446feb80e9e6",
+      "language": "ps-PK",
+      "text": "چا سره شیدې دي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-a28fd21b3e1c",
+      "language": "en-GB",
+      "text": "Who said, \"Here you are.\"?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-95f9b88b8933",
+      "language": "ps-PK",
+      "text": "چا وویل: \"دا واخلئ\"؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-efc1923cf839",
+      "language": "en-GB",
+      "text": "What is lost?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-96e8d897c422",
+      "language": "ps-PK",
+      "text": "څه ورک دي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-853a01b4c223",
+      "language": "en-GB",
+      "text": "Who has a box?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-137dfbc91fd2",
+      "language": "ps-PK",
+      "text": "چا سره صندوق دی؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-e0ba6f823978",
+      "language": "en-GB",
+      "text": "Is Ali sad at the start?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-b0a85a29b3e7",
+      "language": "ps-PK",
+      "text": "آیا علي په شروع کې خفه دی؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-d07dfd2c7d26",
+      "language": "ps-PK",
+      "text": "علي سره څه دي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-7197a2eb9dc4",
+      "language": "en-GB",
+      "text": "Where does Ali go first?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-b06413b6a2ad",
+      "language": "ps-PK",
+      "text": "علي اول چرته ځي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-352c6b3f3940",
+      "language": "en-GB",
+      "text": "Where does Ali go at the end?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-3bb10ea9024a",
+      "language": "ps-PK",
+      "text": "علي په اخر کې چرته ځي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-50723518e759",
+      "language": "en-GB",
+      "text": "What does Ali have at the start?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-3f1e7d6513b6",
+      "language": "ps-PK",
+      "text": "په شروع کې علي سره څه دي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-f3ad313abd55",
+      "language": "en-GB",
+      "text": "Who has a pen at the start?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-fcd1c9c8273e",
+      "language": "ps-PK",
+      "text": "په شروع کې چا سره قلم دی؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-7caabe39e276",
+      "language": "en-GB",
+      "text": "What did Ali say first?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-4088f0c4082b",
+      "language": "ps-PK",
+      "text": "علي اول څه وویل؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-7ea812ad4a62",
+      "language": "en-GB",
+      "text": "What can swim?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-ce5a902d61eb",
+      "language": "ps-PK",
+      "text": "څه لامبو وهلی شي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-6b0a68c1b003",
+      "language": "en-GB",
+      "text": "Is the sun hot?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-f71b8dfee78c",
+      "language": "ps-PK",
+      "text": "آیا لمر ګرم دی؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-bb7365f0ee68",
+      "language": "en-GB",
+      "text": "Where do we go at the end?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-e99658ee1ad4",
+      "language": "ps-PK",
+      "text": "موږ په اخر کې چرته ځو؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-3abd0ca9d57f",
+      "language": "en-GB",
+      "text": "Where does Ali go?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-a4b7cfef0b03",
+      "language": "ps-PK",
+      "text": "علي چرته ځي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-1a22741e88a4",
+      "language": "en-GB",
+      "text": "Who said, \"Yes, I can.\"?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-51657d030994",
+      "language": "ps-PK",
+      "text": "چا وویل: \"هو، کولی شم\"؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-4f5f96ab1d82",
+      "language": "en-GB",
+      "text": "Is it a hot day?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-ce5d4ac050c8",
+      "language": "ps-PK",
+      "text": "آیا ګرمه ورځ ده؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-e179a477ebd1",
+      "language": "en-GB",
+      "text": "Where do Ali and Ayesha play?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-9e5049397905",
+      "language": "ps-PK",
+      "text": "علي او عایشه چرته لوبې کوي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "en-GB-48b6ebf36dbc",
+      "language": "en-GB",
+      "text": "What is bright?",
+      "kind": "speech",
+      "recordingNotes": "A friendly question to a child; clear and slow.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
+    },
+    {
+      "id": "ps-PK-3cf4c66a0d52",
+      "language": "ps-PK",
+      "text": "څه روښانه دي؟",
+      "kind": "speech",
+      "recordingNotes": "Lower Dir Pashto, polite plural; calm, slow and warm.",
+      "file": null,
+      "alignmentFile": null,
+      "recordingStatus": "pending_recording",
+      "review": {
+        "status": "pending_review",
+        "english": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "pashto": {
+          "reviewer": null,
+          "signedAt": null
+        },
+        "phonics": {
+          "reviewer": null,
+          "signedAt": null
+        }
+      }
     }
   ]
 }

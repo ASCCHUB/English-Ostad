@@ -120,3 +120,12 @@ test('daily pace: three new lessons a day by default, a grown-up can change it, 
  // The day and the setting survive saving.
  const saved=validateCourse(JSON.parse(JSON.stringify(setDailyLimit(p,2))));assert.equal(saved.dailyLimit,2);assert.equal(saved.mastered[outlineLessons[0].id].day,day1);
 });
+
+test('reading for meaning: three new questions after every story, and a read-the-word picture task from Level 3',()=>{
+ for(const l of lessons.filter(l=>l.content.story)){
+  const qs=l.tasks.filter(t=>t.storyQuestion),checks=new Set((l.content.story.questions||[]).map(q=>q.question));
+  assert.equal(qs.length,3,l.id);assert.ok(qs.every(t=>!checks.has(t.cue.questionEn)&&t.options.some(o=>o.id===t.answer)),l.id);
+  const read=l.tasks.findIndex(t=>t.mode==='read');assert.ok(l.tasks.findIndex(t=>t.storyQuestion)>read,l.id);
+ }
+ for(const l of lessons.filter(l=>l.level>=3)){const t=l.tasks.filter(t=>t.readPicture);assert.ok(t.length>=1,l.id);assert.ok(t.every(x=>x.cue.text&&!x.cue.audioId&&x.options.every(o=>!o.audioId&&!o.audioText)),l.id);}
+});

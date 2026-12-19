@@ -109,6 +109,26 @@ function review(l){
  for(const back of [1,3,10])for(let k=back;k<back+3&&at-k>=0;k++)if(fromLesson(course.lessons[at-k]))break;
  return out;
 }
+// Reading for meaning. After a story: three practice questions (who, what, where), different from the check's.
+// From Level 3: read a word (no sound) and choose its picture.
+const STORY_QUESTION={enEditorialGloss:'Read the story again. Then answer the question.',ps:'قیصه بیا ولولئ. بیا پوښتنې ته ځواب ورکړئ.',psAudioId:null};
+const READ_PICTURE=instructionOf('PictureSentenceMatch');
+function storyQuestions(l){
+ const st=l.content.story;if(!st?.practiceQuestions?.length)return [];
+ const a={id:`${l.id}-story-questions`,type:'StoryQuestions',instruction:STORY_QUESTION},answers=[...st.practiceQuestions,...(st.questions||[])].map(q=>q.answer);
+ const yesNo=x=>['Yes','No'].includes(x);
+ return st.practiceQuestions.map((q,i)=>{const options=yesNo(q.answer)?['Yes','No']:unique([q.answer,...answers.filter(x=>x!==q.answer&&!yesNo(x))]).slice(0,3);
+  return {...base(l,a,i,'choice',q.answer,{text:'',questionEn:q.question,questionPs:q.psQuestion,questionPsAudioId:q.psAudioId,audioId:q.questionAudioId||null}),options:shuffled(options,l.id+i).map(text=>({id:text,text})),domain:'meaning',storyQuestion:true};});
+}
+function readAndChoose(l,buildable){
+ if(l.level<3)return [];
+ const a={id:`${l.id}-read-picture`,type:'ReadPicture',instruction:READ_PICTURE},seen=new Set();
+ const pool=unique([...buildable,...l.content.wordIds,...candidates(l,'').reverse()]).filter(id=>readable(l,id)&&pictureFor(id));
+ const out=[];for(const id of pool){if(out.length>=2)break;const t=pictureChoice(l,a,out.length,id);if(t.options.length<3||seen.has(id))continue;seen.add(id);
+  // Reading, not listening: the pictures carry no sound, so the child must read the word.
+  t.options=t.options.map(o=>({...o,audioText:null,audioId:null}));t.preClips=[];t.readPicture=true;out.push(t);}
+ return out;
+}
 export function compileLesson(l){
  const tasks=[];const entries=unique([...l.content.wordIds,...l.content.trickyWordIds]);
  // Lessons with no word list (stories, reviews) build words taken from their own sentences, never a stand-in like "cat".
@@ -151,10 +171,10 @@ export function compileLesson(l){
     // No picture to match: the instruction must fit what the child actually does.
     if(!id){const other=course.lessons.flatMap(x=>x.activities).find(x=>x.type===(l.content.sentences.length?'SentenceBuild':'SoundContrast')).instruction;for(const t of block)Object.assign(t,{instructionPs:other.ps,instructionEn:other.enEditorialGloss,instructionAudio:other.psAudioId});}break;}
    case 'ChangeOneLetter':block=a.content.chain.slice(1).map((id,i)=>({...wordBuild(l,a,i,id),previousWord:a.content.chain[i]}));break;
-   case 'ReadAlong':block=[{...base(l,a,0,'read',null),sentences:l.content.story?.sentences||l.content.sentences}];break;
+   case 'ReadAlong':block=[{...base(l,a,0,'read',null),sentences:l.content.story?.sentences||l.content.sentences},...storyQuestions(l)];break;
    case 'StorySequence':{const lines=(l.content.story?.sentences||[]).slice(0,3);block=[{...base(l,a,0,'build',lines,{text:''}),tokens:lines,sequence:true}];break;}
    case 'ConversationFill':{const lines=l.content.dialogue[0]||l.content.sentences;block=[{...base(l,a,0,'choice',lines[1],{text:lines[0]}),options:unique([lines[1],...course.lessons.filter(x=>course.lessons.indexOf(x)<=lessonIndex(l)).flatMap(x=>x.content.sentences)]).filter(Boolean).slice(0,3).map(text=>({id:text,text}))}];break;}
-   case 'IndependentCheck':block=[...dictation(l,buildable,sentencePool),...l.assessment.items.map((q,i)=>checkTask(l,a,q,i))];break;
+   case 'IndependentCheck':block=[...readAndChoose(l,buildable),...dictation(l,buildable,sentencePool),...l.assessment.items.map((q,i)=>checkTask(l,a,q,i))];break;
    case 'Celebration':block=[{...base(l,a,0,'celebrate',null),achievement:l.achievement,enTarget:l.content.letters[0]||l.content.sentences[0]||l.content.story?.sentences[0]||textFor(entries[0]||'')}];break;
    default:throw Error('Unsupported course activity '+a.type);
   }

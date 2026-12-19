@@ -1,3 +1,4 @@
+import {storyQuestionUrdu} from './storyQuestionsUr.js';
 // Urdu help lines for the course, class map and games (added 2026-11-07). Keyed by the English text on screen.
 // Every line is a DRAFT (status "check") until a fluent Urdu teacher reviews it; see docs/URDU.md.
 // English learning words and sound marks (sss, a-a-a) stay in English inside the Urdu.
@@ -23,6 +24,7 @@ const lines={
  'Read the word. Which picture shows it?':'لفظ پڑھیں۔ کون سی تصویر اسے دکھاتی ہے؟',
  'Listen. Then build the word with letters.':'سنیں، پھر حروف سے لفظ بنائیں۔',
  'Listen. Then build the sentence you hear.':'جملہ سنیں۔ پھر اسے الفاظ سے بنائیں۔',
+ 'Read the story again. Then answer the question.':'کہانی دوبارہ پڑھیں۔ پھر سوال کا جواب دیں۔',
  'Which letter is missing? Put it in its place.':'کون سا حرف غائب ہے؟ اسے اس کی جگہ پر رکھیں۔',
  'Look at these words, listen and remember them. Some letters here do not make their usual sound.':'یہ الفاظ دیکھیں، سنیں اور یاد رکھیں۔ یہاں کچھ حروف اپنی عام آواز نہیں دیتے۔',
  'Put the words in order to make the sentence.':'الفاظ کو ترتیب سے رکھ کر جملہ بنائیں۔',
@@ -178,6 +180,7 @@ export function urdu(en){
 export const urduLines=lines;
 // Course hints exist in Pashto only; their Urdu drafts, keyed by the Pashto hint.
 export const urduHints={
+ ...storyQuestionUrdu,
  'تصویر او د قیصې خبره بیا په یاد کړئ.':'تصویر اور کہانی کی بات دوبارہ یاد کریں۔',
  'د ټکي شکل او اواز بیا وګورئ.':'حرف کی شکل اور آواز دوبارہ دیکھیں۔',
  'لفظ بیا واورئ. د هر اواز لپاره سم ټکی غوره کړئ.':'لفظ دوبارہ سنیں۔ ہر آواز کے لیے صحیح حرف چنیں۔',
