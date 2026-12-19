@@ -8,7 +8,7 @@
 import {readFile,writeFile} from 'node:fs/promises';
 const root=new URL('../',import.meta.url),read=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
 const curriculum=await read('docs/beginner-course-phase1/curriculum.json'),manifest=await read('docs/beginner-course-phase1/audio-manifest.json');
-const VERSION='first-steps-2026-12-19-v3';
+const VERSION='first-steps-2026-12-19-v4';
 export function buildCourse(){
  return {
   version:VERSION,reviewStatus:curriculum.status,
