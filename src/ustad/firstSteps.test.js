@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {course,lessons,taskTiles,taskOptions,recordings} from './firstSteps/tasks.js';
-import {freshCourse,freshSession,outlineLessons,changeCourse,validateCourse,isUnlocked,continueIndex,grade} from './firstSteps/state.js';
+import {freshCourse,freshSession,outlineLessons,changeCourse,validateCourse,isUnlocked,continueIndex,grade,finishedToday,pacedOut,setDailyLimit} from './firstSteps/state.js';
 import {mergeCourseProfile} from './firstSteps/profile.js';
 import {freshProfile} from './engine.js';
 import {persistCourse,hydrateCourse} from './firstSteps/store.js';
@@ -23,7 +23,8 @@ function solve(p,i,{wrong=false}={}){
  p=step(p,i,{type:'NEXT'});return p;
 }
 test('every lesson and task can complete cumulatively, preserving valid checkpoints',()=>{
- let p=freshCourse();let count=0;
+ // All 130 lessons in one run: the grown-up setting "no daily limit" (the daily pace has its own test).
+ let p={...freshCourse(),dailyLimit:0};let count=0;
  for(let i=0;i<lessons.length;i++){assert.ok(isUnlocked(p,i));let guard=0;while(p.lessons[lessons[i].id]?.status!=='completed'){assert.ok(guard++<80,lessons[i].id);p=solve(p,i);p=validateCourse(JSON.parse(JSON.stringify(p)));count++;}assert.ok(p.mastered[lessons[i].id]);if(i+1<79)assert.ok(isUnlocked(p,i+1));}
  assert.equal(count,lessons.reduce((n,l)=>n+l.tasks.length,0));assert.equal(Object.keys(p.mastered).length,lessons.length);
 });
@@ -104,3 +105,18 @@ test('back checkpoints retain later first attempts through save and resume',()=>
 test('tracing requires ordered dots followed by drawing before Next',()=>{const index=outlineLessons.findIndex(l=>l.tasks.some(t=>t.mode==='trace')),meta=outlineLessons[index],cursor=meta.tasks.findIndex(t=>t.mode==='trace');let s={...freshSession(),cursor};const draw={type:'STROKE',points:[[0.3,0.3],[0.5,0.6],[0.7,0.8]]};assert.equal(transition(s,draw,meta),s);assert.equal(transition(s,{type:'DOT',index:2},meta),s);for(let n=0;n<4;n++)s=transition(s,{type:'DOT',index:n},meta);assert.equal(transition(s,{type:'NEXT'},meta),s);assert.equal(transition(s,{type:'STROKE',points:[[0.5,0.5],[0.501,0.501]]},meta),s);s=transition(s,draw,meta);assert.equal(s.strokes.length,1);assert.equal(transition(s,{type:'NEXT'},meta).cursor,cursor+1);});
 
 test('tapping retry feedback clears the draft but preserves the question, audio and attempts',()=>{const meta=outlineLessons.find(l=>l.tasks.some(t=>t.mode==='build')),cursor=meta.tasks.findIndex(t=>t.mode==='build'),t=meta.tasks[cursor];const s={...freshSession(),cursor,placed:['0','1'],chosen:'wrong',first:{[t.id]:false},tries:{[t.id]:2},listened:['heard']};const next=transition(s,{type:'TRY_AGAIN'},meta);assert.equal(next.cursor,cursor);assert.deepEqual(next.placed,[]);assert.equal(next.chosen,null);assert.deepEqual(next.first,s.first);assert.deepEqual(next.tries,s.tries);assert.deepEqual(next.listened,s.listened);assert.equal(transition({...s,currentSolved:true},{type:'TRY_AGAIN'},meta).currentSolved,true);});
+
+test('daily pace: three new lessons a day by default, a grown-up can change it, and nothing finished is lost',()=>{
+ const day1='2026-12-20',day2='2026-12-21';let p=freshCourse();assert.equal(p.dailyLimit,3);
+ const finish=(p,i,day)=>{const id=outlineLessons[i].id;const checks=outlineLessons[i].tasks.filter(t=>t.stage==='check').map(t=>t.id);return {...p,mastered:{...p.mastered,[id]:{day,first:Object.fromEntries(checks.map(c=>[c,true])),taskCount:outlineLessons[i].tasks.length,promptMode:'recorded_or_device'}}};};
+ for(let i=0;i<3;i++){assert.ok(isUnlocked(p,i,day1));p=finish(p,i,day1);}
+ assert.equal(finishedToday(p,day1),3);assert.ok(!isUnlocked(p,3,day1));assert.ok(pacedOut(p,3,day1));
+ // Finished lessons stay open for practice; tomorrow the next lesson opens.
+ assert.ok(isUnlocked(p,1,day1));assert.ok(isUnlocked(p,3,day2));assert.ok(!pacedOut(p,3,day2));
+ // A lesson already started today stays open.
+ assert.ok(isUnlocked({...p,lessons:{[outlineLessons[3].id]:freshSession()}},3,day1));
+ // A grown-up can allow more, or turn the limit off.
+ assert.ok(isUnlocked(setDailyLimit(p,5),3,day1));assert.ok(isUnlocked(setDailyLimit(p,0),3,day1));assert.equal(setDailyLimit(p,7),p);
+ // The day and the setting survive saving.
+ const saved=validateCourse(JSON.parse(JSON.stringify(setDailyLimit(p,2))));assert.equal(saved.dailyLimit,2);assert.equal(saved.mastered[outlineLessons[0].id].day,day1);
+});

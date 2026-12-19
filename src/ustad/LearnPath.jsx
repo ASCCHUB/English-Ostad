@@ -5,7 +5,7 @@ import {support} from './supportCopy.js';
 import {SayIt} from './firstSteps/activities.jsx';
 import {sayWord} from './firstSteps/audio.js';
 import {lessons as courseLessons} from './firstSteps/tasks.js';
-import {continueIndex,isUnlocked,lessonPlace,skippedByTest} from './firstSteps/state.js';
+import {continueIndex,isUnlocked,lessonPlace,skippedByTest,pacedOut} from './firstSteps/state.js';
 import {hydrateCourse} from './firstSteps/store.js';
 import {wordPhoto} from './wordPhotos.js';
 import {classProgress,topicUnits,topicUnitById,topicUnitReached,topicReached,topics,topicWord,extraPractice,spellWords,playableGames,currentClass,gamesByClass,gameEntry,readableBy,sentenceReadable,unitWordReadable,pathLessonIndex} from './learningPath.js';
@@ -43,7 +43,7 @@ function CourseClass({c,course,next,profile,go}){
   const done=!!course.mastered[l.id],skipped=skippedByTest(course,at),openLesson=isUnlocked(course,at),place=lessonPlace(at),units=topicUnits.filter(u=>u.after===l.id);
   return [<button key={l.id} className={`lp-lesson ${done?'lp-done':''} ${skipped?'lp-skipped':''} ${at===next?'lp-next':''}`} disabled={!openLesson} onClick={()=>go('beginner-lesson',at)}>
     <span aria-hidden="true">{done?'✓':openLesson?'▶':'🔒'} <b className="lp-num" aria-label={`Lesson ${place.number}`}>{place.number}</b></span>
-    {l.content.letters.length?<span className="lp-letters" lang="en" dir="ltr">{l.content.letters.join(' ')}</span>:<Bi en={l.title} ps={l.titlePs}/>}{skipped&&<Bi as="small" en="Skipped by test" ps="د ازموینې له مخې پرېښودل شو"/>}
+    {l.content.letters.length?<span className="lp-letters" lang="en" dir="ltr">{l.content.letters.join(' ')}</span>:<Bi en={l.title} ps={l.titlePs}/>}{skipped&&<Bi as="small" en="Skipped by test" ps="د ازموینې له مخې پرېښودل شو"/>}{pacedOut(course,at)&&<Bi as="small" en="Opens tomorrow" ps="سبا پرانیستل کېږي" ur="کل کھلے گا"/>}
    </button>,
    ...units.map(u=>{const reached=topicUnitReached(profile,u),seen=profile.completed?.includes(u.id);return <button key={u.id} className={`lp-lesson lp-topic ${seen?'lp-done':''}`} disabled={!reached} onClick={()=>go('topic-unit',topicUnits.indexOf(u))}>
     <span aria-hidden="true">{seen?'✓':reached?'★':'🔒'}</span><Bi en={u.en} ps={u.ps}/></button>;})];
