@@ -74,6 +74,25 @@ function checkTask(l,a,q,i){
  else task=wordChoice(l,a,i,target||q.answer);
  task.id=q.id;task.stage='check';task.domain=q.domain||task.domain;return task;
 }
+// Writing from listening: the child hears a word (or, from Level 4, a sentence) with nothing written or pictured,
+// and builds it from tiles that include a few wrong ones.
+const BUILD_INSTRUCTION=course.lessons.flatMap(l=>l.activities).find(a=>a.type==='IndependentBuild').instruction;
+const SENTENCE_DICTATION={enEditorialGloss:'Listen. Then build the sentence you hear.',ps:'جمله واورئ. بیا یې له لفظونو نه جوړه کړئ.',psAudioId:null};
+function wrongTiles(l,tokens,n,seed){const have=new Set(tokens.map(t=>t.toLowerCase())),index=lessonIndex(l);
+ const taught=course.gpcs.filter(g=>{const i=course.lessons.findIndex(x=>x.id===g.introducedAt);return i>=0&&i<=index&&!g.spelling.includes('_')&&!g.id.includes('-');}).map(g=>g.spelling);
+ const sounds=sp=>course.gpcs.filter(g=>g.spelling===sp).map(g=>g.recordingId),heard=new Set(tokens.flatMap(t=>sounds(t.toLowerCase())));
+ // No wrong tile may spell a sound that is in the word (er/ir, c/k) or sound nearly the same as one of its letters.
+ const clash=x=>sounds(x).some(r=>heard.has(r))||[...x].some(c=>tokens.some(t=>[...t.toLowerCase()].some(d=>confusable(c,d))));
+ return shuffled(unique(taught).filter(x=>!have.has(x)&&tokens.every(t=>!t.includes(x)&&!x.includes(t))&&!clash(x)),seed).slice(0,n);}
+function wrongWords(l,tokens,n,seed){const have=new Set(tokens.map(t=>t.toLowerCase()));return shuffled(candidates(l,'').filter(w=>!have.has(w)&&/^[a-z]+$/.test(w)),seed).slice(0,n);}
+function dictation(l,buildable,sentences){
+ if(l.level<2||!buildable.length)return [];
+ const a={id:`${l.id}-dictation`,type:'Dictation',instruction:BUILD_INSTRUCTION},out=[];
+ buildable.filter(id=>words[id]?.segments?.length>1).slice(0,4).forEach((id,i)=>{const t=wordBuild(l,a,i,id);t.cue={...t.cue,picture:null,pictureWord:null};t.pool=[...t.tokens,...wrongTiles(l,t.tokens,i%2?3:2,l.id+id)];t.dictation=true;out.push(t);});
+ if(l.level>=4){const sa={id:`${l.id}-dictation-sentence`,type:'Dictation',instruction:SENTENCE_DICTATION};
+  sentences.filter(x=>englishClip(x)).slice(0,2).forEach((text,i)=>{const t=sentenceBuild(l,sa,i,text),audio=englishClip(text);t.cue={text:'',audioId:audio,audioText:text,requiresDelivery:true,parentText:text};t.pool=[...t.tokens,...wrongWords(l,t.tokens,2,l.id+text)];t.dictation=true;out.push(t);});}
+ return out;
+}
 export function compileLesson(l){
  const tasks=[];const entries=unique([...l.content.wordIds,...l.content.trickyWordIds]);
  // Lessons with no word list (stories, reviews) build words taken from their own sentences, never a stand-in like "cat".
@@ -119,7 +138,7 @@ export function compileLesson(l){
    case 'ReadAlong':block=[{...base(l,a,0,'read',null),sentences:l.content.story?.sentences||l.content.sentences}];break;
    case 'StorySequence':{const lines=(l.content.story?.sentences||[]).slice(0,3);block=[{...base(l,a,0,'build',lines,{text:''}),tokens:lines,sequence:true}];break;}
    case 'ConversationFill':{const lines=l.content.dialogue[0]||l.content.sentences;block=[{...base(l,a,0,'choice',lines[1],{text:lines[0]}),options:unique([lines[1],...course.lessons.filter(x=>course.lessons.indexOf(x)<=lessonIndex(l)).flatMap(x=>x.content.sentences)]).filter(Boolean).slice(0,3).map(text=>({id:text,text}))}];break;}
-   case 'IndependentCheck':block=l.assessment.items.map((q,i)=>checkTask(l,a,q,i));break;
+   case 'IndependentCheck':block=[...dictation(l,buildable,sentencePool),...l.assessment.items.map((q,i)=>checkTask(l,a,q,i))];break;
    case 'Celebration':block=[{...base(l,a,0,'celebrate',null),achievement:l.achievement,enTarget:l.content.letters[0]||l.content.sentences[0]||l.content.story?.sentences[0]||textFor(entries[0]||'')}];break;
    default:throw Error('Unsupported course activity '+a.type);
   }
