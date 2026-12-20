@@ -86,7 +86,8 @@ export function validateCourse(input){
  if(!object(input)||input.version!==COURSE_VERSION||!int(input.revision,Number.MAX_SAFE_INTEGER)||!int(input.startIndex,outline.lessons.length-1)||typeof input.liveReader!=='boolean'||!object(input.lessons)||Object.keys(input.lessons).length>outline.lessons.length||!object(input.mastered)||Object.keys(input.mastered).length>outline.lessons.length||input.resume!==null&&!outline.lessons.some(l=>l.id===input.resume))fail();
  if(input.dailyLimit!==undefined&&!DAILY_CHOICES.includes(input.dailyLimit))fail();
  const output={...freshCourse(),revision:input.revision,startIndex:input.startIndex,liveReader:input.liveReader,resume:input.resume,dailyLimit:input.dailyLimit??DAILY_LIMIT};
- for(const [id,c] of Object.entries(input.mastered)){const meta=outline.lessons.find(l=>l.id===id);if(!meta||!object(c)||!object(c.first)||c.taskCount!==meta.tasks.length||!['live_reader','recorded_or_device'].includes(c.promptMode)||!masteredValid(c,meta)||Object.entries(c.first).some(([k,v])=>!meta.tasks.some(t=>t.stage==='check'&&t.id===k)||typeof v!=='boolean'))fail();if(c.day!==undefined&&!validDay(c.day))fail();output.mastered[id]={...(c.day?{day:c.day}:{}),first:{...c.first},taskCount:c.taskCount,promptMode:c.promptMode};}
+ for(const [id,c] of Object.entries(input.mastered)){const meta=outline.lessons.find(l=>l.id===id);if(meta&&object(c)&&c.restored===true&&(c.day===undefined||validDay(c.day))){output.mastered[id]={...(c.day?{day:c.day}:{}),restored:true,first:{},taskCount:meta.tasks.length,promptMode:'recorded_or_device'};continue;}
+  if(!meta||!object(c)||!object(c.first)||c.taskCount!==meta.tasks.length||!['live_reader','recorded_or_device'].includes(c.promptMode)||!masteredValid(c,meta)||Object.entries(c.first).some(([k,v])=>!meta.tasks.some(t=>t.stage==='check'&&t.id===k)||typeof v!=='boolean'))fail();if(c.day!==undefined&&!validDay(c.day))fail();output.mastered[id]={...(c.day?{day:c.day}:{}),first:{...c.first},taskCount:c.taskCount,promptMode:c.promptMode};}
  for(const [id,s] of Object.entries(input.lessons)){
   const meta=outline.lessons.find(l=>l.id===id);if(!meta||!object(s)||!int(s.cursor,meta.tasks.length)||!Array.isArray(s.solved)||s.solved.length!==s.cursor||s.solved.some((v,i)=>v!==meta.tasks[i].id)||!['active','retry','completed'].includes(s.status)||!int(s.round)||!object(s.first)||!object(s.tries)||typeof s.currentSolved!=='boolean'||!Array.isArray(s.placed)||new Set(s.placed).size!==s.placed.length||!int(s.dots,4)||!Array.isArray(s.strokes)||s.strokes.length>20||!Array.isArray(s.listened)||s.listened.length>100||!s.listened.every(v=>typeof v==='string')||!Array.isArray(s.history)||s.history.length>20)fail();
   for(const [k,v] of Object.entries(s.first))if(!meta.tasks.some(t=>t.id===k)||typeof v!=='boolean')fail();
@@ -117,4 +118,35 @@ export function validateCourse(input){
  // A parent can move the starting point backwards. Preserve later checkpoints
  // while their lessons are locked; saved work itself never unlocks a lesson.
  return output;
+}
+
+// ---------- Keeping progress safe ----------
+// Saved progress that no longer passes the checks above (an older app version, a changed lesson, a damaged save)
+// is never thrown away. salvageCourse keeps everything that can still be trusted:
+//  • every finished lesson that still exists: with its check answers when they still match, otherwise marked
+//    restored (finished, but the old answers are not kept);
+//  • the starting lesson, the daily pace and the place to continue;
+// and drops only lessons that were half done (they start again from the beginning).
+export function salvageCourse(input,now=new Date().toISOString()){
+ try{return validateCourse(input);}catch{/* fall through to a careful copy */}
+ const out=freshCourse(),object=o=>o&&typeof o==='object'&&!Array.isArray(o);if(!object(input))return out;
+ out.revision=Number.isSafeInteger(input.revision)&&input.revision>=0?input.revision+1:1;
+ out.liveReader=input.liveReader===true;if(DAILY_CHOICES.includes(input.dailyLimit))out.dailyLimit=input.dailyLimit;
+ for(const [id,c] of Object.entries(object(input.mastered)?input.mastered:{})){const meta=outline.lessons.find(l=>l.id===id);if(!meta||!object(c))continue;
+  const checks=meta.tasks.filter(t=>t.stage==='check').map(t=>t.id),first=object(c.first)?Object.fromEntries(Object.entries(c.first).filter(([k,v])=>checks.includes(k)&&typeof v==='boolean')):{};
+  const kept={...(validDay(c.day)?{day:c.day}:{}),first,taskCount:meta.tasks.length,promptMode:'recorded_or_device'};
+  out.mastered[id]=Object.keys(first).length&&masteredValid(kept,meta)?kept:{...(validDay(c.day)?{day:c.day}:{}),restored:true,first:{},taskCount:meta.tasks.length,promptMode:'recorded_or_device'};}
+ const start=Number.isSafeInteger(input.startIndex)&&input.startIndex>0&&input.startIndex<outline.lessons.length?input.startIndex:0;
+ if(start){out.startIndex=start;out.placement={source:'parent',startIndex:start,level:outline.lessons[start].level,date:typeof input.placement?.date==='string'&&Number.isFinite(Date.parse(input.placement.date))?input.placement.date:now};}
+ if(outline.lessons.some(l=>l.id===input.resume))out.resume=input.resume;
+ return validateCourse(out);
+}
+// Two copies of the same learner's course (this phone and a backup or an older save): nothing finished is lost
+// and the newer copy never loses to the older one. Finished lessons are joined; for the rest, the copy with the
+// higher revision wins.
+export function mergeCourses(a,b){
+ const x=salvageCourse(a),y=salvageCourse(b),[newer,older]=x.revision>=y.revision?[x,y]:[y,x];
+ const mastered={...older.mastered};for(const [id,c] of Object.entries(newer.mastered))if(!mastered[id]||mastered[id].restored||!c.restored)mastered[id]=c;
+ const lessons=Object.fromEntries(Object.entries(newer.lessons).filter(([id])=>!mastered[id]||newer.mastered[id]));
+ return validateCourse({...newer,revision:Math.max(x.revision,y.revision)+1,mastered,lessons});
 }
