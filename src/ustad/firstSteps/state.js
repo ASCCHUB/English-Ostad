@@ -19,7 +19,7 @@ export function todayKey(date=new Date()){return `${date.getFullYear()}-${String
 export function finishedToday(progress,today=todayKey()){return Object.values(progress.mastered||{}).filter(m=>m.day===today).length;}
 // True when this lesson would be open, but today's new lessons are used up.
 export function pacedOut(progress,index,today=todayKey()){const l=outline.lessons[index],limit=progress.dailyLimit??DAILY_LIMIT;
- return !!l&&!lessonPreview&&limit>0&&index>progress.startIndex&&!progress.mastered[l.id]&&!progress.lessons[l.id]&&!!progress.mastered[outline.lessons[index-1]?.id]&&finishedToday(progress,today)>=limit;}
+ return !!l&&!everythingUnlocked()&&limit>0&&index>progress.startIndex&&!progress.mastered[l.id]&&!progress.lessons[l.id]&&!!progress.mastered[outline.lessons[index-1]?.id]&&finishedToday(progress,today)>=limit;}
 export function setDailyLimit(progress,limit){return DAILY_CHOICES.includes(limit)?{...progress,revision:progress.revision+1,dailyLimit:limit}:progress;}
 export function grade(session,meta){const checks=meta.tasks.filter(t=>t.stage==='check'),correct=checks.filter(t=>session.first[t.id]===true);return {correct:correct.length,total:checks.length,passed:checks.length>=5&&correct.length>=Math.ceil(checks.length*0.8)&&correct.some(t=>t.constructed)&&meta.requiredDomains.every(d=>correct.some(t=>t.domain===d))&&meta.requiredIds.every(id=>correct.some(t=>t.id===id))};}
 const resetInput=s=>({...s,placed:[],dots:0,strokes:[],listened:[],chosen:null,currentSolved:false});
@@ -53,7 +53,13 @@ export function transition(session,event,meta,liveReader=false){
  }
  return session;
 }
-export function isUnlocked(progress,index,today=todayKey()){return index>=0&&index<outline.lessons.length&&(lessonPreview||index<=progress.startIndex||!!progress.mastered[outline.lessons[index].id]||!!progress.mastered[outline.lessons[index-1].id]&&!pacedOut(progress,index,today));}
+// "Unlock every lesson" (parent area, behind the grown-up check): every lesson in every level opens, with no
+// prerequisites and no daily pace. It changes nothing that is saved: switching it off brings back the normal order,
+// and finished lessons stay finished. App sets it from the active learner's settings before anything is drawn.
+let unlockEverything=false;
+export function setUnlockEverything(on){unlockEverything=!!on;}
+export function everythingUnlocked(){return lessonPreview||unlockEverything;}
+export function isUnlocked(progress,index,today=todayKey()){return index>=0&&index<outline.lessons.length&&(everythingUnlocked()||index<=progress.startIndex||!!progress.mastered[outline.lessons[index].id]||!!progress.mastered[outline.lessons[index-1].id]&&!pacedOut(progress,index,today));}
 export function continueIndex(progress){const resume=outline.lessons.findIndex(l=>l.id===progress.resume);if(resume>=0&&isUnlocked(progress,resume)&&progress.lessons[progress.resume]?.status!=='completed')return resume;const next=outline.lessons.findIndex((l,i)=>i>=progress.startIndex&&(isUnlocked(progress,i)||pacedOut(progress,i))&&!progress.mastered[l.id]);return next<0?progress.startIndex:next;}
 export function changeCourse(progress,index,event,answer){if(!isUnlocked(progress,index))return progress;const meta=outline.lessons[index],old=progress.lessons[meta.id]||freshSession();if(event.type==='REPLAY'&&progress.mastered[meta.id])return {...progress,revision:progress.revision+1,resume:meta.id,lessons:{...progress.lessons,[meta.id]:freshSession()}};const next=transition(old,{...event,answer},meta,progress.liveReader);return next===old?progress:{...progress,revision:progress.revision+1,resume:meta.id,lessons:{...progress.lessons,[meta.id]:next},mastered:next.status==='completed'?{...progress.mastered,[meta.id]:{...(progress.mastered[meta.id]?.day?{day:progress.mastered[meta.id].day}:{day:todayKey()}),first:Object.fromEntries(meta.tasks.filter(t=>t.stage==='check').map(t=>[t.id,next.first[t.id]])),taskCount:meta.tasks.length,promptMode:progress.liveReader?'live_reader':'recorded_or_device'}}:progress.mastered};}
 // Progress saved under an earlier course version: finished lessons that still exist stay finished
