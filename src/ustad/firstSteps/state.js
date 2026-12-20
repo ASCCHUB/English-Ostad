@@ -1,4 +1,4 @@
-import {validateAssessment,assessmentRecommendation,assessmentPlacement} from '../startingAssessment.js';
+import {validateAssessment,assessmentRecommendation,assessmentPlacement,ASSESSMENT_VERSION} from '../startingAssessment.js';
 import {lessonPreview} from '../lessonPreview.js';
 import outline from './outline.json' with {type:'json'};
 export const COURSE_VERSION=outline.version;
@@ -67,7 +67,7 @@ export function changeCourse(progress,index,event,answer){if(!isUnlocked(progres
 function migrateCourse(input){
  const out={...freshCourse(),revision:Number.isSafeInteger(input.revision)?input.revision:0,liveReader:input.liveReader===true,dailyLimit:DAILY_CHOICES.includes(input.dailyLimit)?input.dailyLimit:DAILY_LIMIT};
  for(const [id,c] of Object.entries(input.mastered&&typeof input.mastered==='object'?input.mastered:{})){const meta=outline.lessons.find(l=>l.id===id),checks=meta?.tasks.filter(t=>t.stage==='check').map(t=>t.id)||[];if(!meta||!c?.first||!Object.keys(c.first).every(k=>checks.includes(k)))continue;const kept={...(validDay(c.day)?{day:c.day}:{}),first:{...c.first},taskCount:meta.tasks.length,promptMode:['live_reader','recorded_or_device'].includes(c.promptMode)?c.promptMode:'recorded_or_device'};if(masteredValid(kept,meta))out.mastered[id]=kept;}
- const p=input.placement;if(p&&Number.isSafeInteger(p.level)&&(p.level>=2||p.source==='starting-check'&&p.level===1)&&p.level<=5){const start=outline.lessons.findIndex(l=>l.level===p.level);if(start>=0){out.placement=p;out.startIndex=start;}}
+ const p=input.placement;if(p&&Number.isSafeInteger(p.level)&&(p.level>=2||p.source==='starting-check'&&p.level===1)&&p.level<=10){const start=outline.lessons.findIndex(l=>l.level===p.level);if(start>=0){out.placement=p;out.startIndex=start;}}
  if(outline.lessons.some(l=>l.id===input.resume))out.resume=input.resume;
  return out;
 }
@@ -107,8 +107,8 @@ export function validateCourse(input){
   const p=input.placement;if(!int(p.startIndex,outline.lessons.length-1)||input.startIndex!==p.startIndex||typeof p.date!=='string'||!Number.isFinite(Date.parse(p.date)))fail();
   let check=null;try{check=p.assessment?validateAssessment(p.assessment):null;}catch{check=null;}
   output.placement={source:'parent',startIndex:p.startIndex,level:outline.lessons[p.startIndex].level,date:p.date,...(check&&check.status!=='intro'?{assessment:check}:{})};
- }else if(input.placement?.source==='starting-check'&&input.placement.assessment?.version==='starting-check-1'){
-  // A first-version check: keep the child's starting lesson as if a grown-up chose it.
+ }else if(input.placement?.source==='starting-check'&&input.placement.assessment?.version!==ASSESSMENT_VERSION){
+  // A check from an earlier version: keep the child's starting lesson as if a grown-up chose it.
   output.placement={source:'parent',startIndex:input.startIndex,level:outline.lessons[input.startIndex].level,date:input.placement.date||new Date(0).toISOString()};
  }else if(input.placement?.source==='starting-check'){
   const check=validateAssessment(input.placement.assessment),r=assessmentRecommendation(check);
