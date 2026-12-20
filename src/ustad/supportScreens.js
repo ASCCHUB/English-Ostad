@@ -365,4 +365,5 @@ export const screenRows=[
 ['Opening the game…','لوبه پرانیستل کېږي…','Loba pranistal kegi…','کھیل کھل رہا ہے…','Khel khul raha hai…'],
 ['More sounds, longer words','نور اوازونه، اوږده لفظونه','Nor awazuna, ogda lafzuna','مزید آوازیں، لمبے الفاظ','Mazeed awazein, lambe alfaaz'],
 ['Listen. Then build the sentence you hear.','جمله واورئ. بیا یې له لفظونو نه جوړه کړئ.','Jumla wawrai. Bya ye la lafzuno na jora krai.','جملہ سنیں۔ پھر اسے الفاظ سے بنائیں۔','Jumla sunein. Phir use alfaaz se banayein.'],
+['Read the story again. Then answer the question.','قیصه بیا ولولئ. بیا پوښتنې ته ځواب ورکړئ.','Qissa bya wololai. Bya pukhtane ta zawab warkrai.','کہانی دوبارہ پڑھیں۔ پھر سوال کا جواب دیں۔','Kahani dobara parhein. Phir sawal ka jawab dein.'],
 ];
