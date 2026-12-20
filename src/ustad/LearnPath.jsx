@@ -47,7 +47,7 @@ function CourseClass({c,course,next,profile,go}){
    </button>,
    ...units.map(u=>{const reached=topicUnitReached(profile,u),seen=profile.completed?.includes(u.id);return <button key={u.id} className={`lp-lesson lp-topic ${seen?'lp-done':''}`} disabled={!reached} onClick={()=>go('topic-unit',topicUnits.indexOf(u))}>
     <span aria-hidden="true">{seen?'✓':reached?'★':'🔒'}</span><Bi en={u.en} ps={u.ps}/></button>;})];
- })}</div>;
+ })}{c.lessonIds.filter(id=>course.mastered[id]).length>=2&&<button className="lp-lesson lp-topic" onClick={()=>go('word-practice')}><span aria-hidden="true">↻</span><Bi en="Word practice" ps="د لفظونو مشق" ur="الفاظ کی مشق"/></button>}</div>;
 }
 function AdventureClass({c,go}){
  return <div className="lp-lessons">{c.lessons.map(l=><button key={l.id} className={`lp-lesson ${l.status==='done'?'lp-done':''} ${l.status==='current'?'lp-next':''}`} disabled={l.status==='later'} onClick={()=>go('path-lesson',l.index)}>

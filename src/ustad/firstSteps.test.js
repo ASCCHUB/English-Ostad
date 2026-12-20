@@ -90,7 +90,8 @@ test('placement checks cover every preceding level and grant access without inve
 });
 test('sentence conventions assess capitals, spaces and full stops without premature punctuation grading',()=>{
  const lesson=lessons.find(l=>l.assessmentKind==='sentence_conventions'),checks=lesson.tasks.filter(t=>t.stage==='check');assert.equal(checks.length,5);assert.ok(checks.some(t=>t.constructed));assert.ok(checks.some(t=>t.options?.some(o=>o.text==='I likeapples.')));assert.ok(checks.some(t=>t.options?.some(o=>o.text==='this is a cat.')));assert.ok(checks.some(t=>t.options?.some(o=>o.text==='This is a cat')));
- const early=lessons.find(l=>l.id==='L4-03').tasks.find(t=>t.mode==='build');assert.equal(early.autoPunctuation,'.');assert.ok(!early.tokens.includes('.'));const later=lesson.tasks.find(t=>t.mode==='build');assert.ok(later.tokens.includes('.'));
+ // Review questions at the start of a lesson come from earlier lessons, so look at the lesson's own sentence tasks.
+ const early=lessons.find(l=>l.id==='L4-03').tasks.find(t=>t.mode==='build'&&!t.review);assert.equal(early.autoPunctuation,'.');assert.ok(!early.tokens.includes('.'));const later=lesson.tasks.find(t=>t.mode==='build'&&!t.review);assert.ok(later.tokens.includes('.'));
 });
 test('every task in a lesson has its own id (progress is saved by task id)',()=>{
  for(const l of lessons){const ids=l.tasks.map(t=>t.id);assert.equal(new Set(ids).size,ids.length,l.id);}
