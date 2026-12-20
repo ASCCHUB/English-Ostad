@@ -1,3 +1,4 @@
+import {setUnlockEverything} from './firstSteps/state.js';
 import OfflineInstall from './OfflineInstall.jsx';
 import Students from './Students.jsx';
 import {addStudent,selectStudent} from './students.js';
@@ -79,6 +80,7 @@ const [shareOpen,setShareOpen]=useState(false),[guideOpen,setGuideOpen]=useState
 useEffect(()=>()=>clearTimeout(memoryTimer.current),[page]);
 useEffect(()=>{if(page!=='parent'){setAdult(false);setGate('');}},[page]);
 const profile=saved.profiles[saved.active]||saved.profiles[0], language=saved.language;
+setUnlockEverything(!!profile?.adventure?.unlockAll);
 const settings={...defaultAdventure,...profile.adventure};
 const colorMode=useColorMode(settings.colorMode);
 const sessionStart=useRef(profile.minutes||0);
