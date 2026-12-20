@@ -13,7 +13,7 @@ import {activityFor} from './activities.jsx';
 import {useAutoNext} from '../learnerPrefs.js';
 import {Picture,Scene,English} from './parts.jsx';
 import './firstSteps.css';
-const levelsPs=['ټکي او اوازونه','اوازونه او لفظونه','د لفظونو لیکل','جملې جوړول','قیصې او خبرې','نور اوازونه، اوږده لفظونه'];
+const levelsPs=['ټکي او اوازونه','اوازونه او لفظونه','د لفظونو لیکل','جملې جوړول','قیصې او خبرې','نور اوازونه، اوږده لفظونه','نور هجې او ګران لفظونه','جملې او لنډې پاراګرافونه','د ورځې موضوعګانې','اوږده لوستل او لیکل'];
 const modesPs={observe:'وګورئ او واورئ',vocab:'لفظونه واورئ',listen:'نوم او اواز جلا واورئ',blend:'اوازونه سره یو ځای کړئ',choice:'سم جواب غوره کړئ',build:'پخپله یې جوړ کړئ',trace:'ټکی ولیکئ',read:'قیصه ولولئ',celebrate:'شاباش!'};
 const modesEn={observe:'Watch and listen',vocab:'Hear the words',listen:'Hear the name and the sound',blend:'Blend the sounds',choice:'Choose the right answer',build:'Build it yourself',trace:'Write the letter',read:'Read the story',celebrate:'Well done!'};
 // Messages are {en,ps} pairs, shown with English first.
