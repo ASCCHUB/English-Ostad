@@ -37,7 +37,7 @@ export default function StartingAssessment({profile,onSave,onFinish,go}){
  }
  const skill=skillOf(question),ins=instructionFor(question),number=state.answers.length+1,max=MAX_ASSESSMENT_QUESTIONS;
  return <section className="starting-check starting-question" data-no-support>
-  <div className="starting-top"><button className="fs-icon" onClick={()=>go('home')} aria-label="Save and leave · محفوظ یې کړئ او ووځئ">←</button><span className="fs-count">{number}</span><div className="fs-bar" role="progressbar" aria-label="Starting check" aria-valuemin={0} aria-valuemax={max} aria-valuenow={number-1}><span style={{width:`${Math.min(100,(number-1)/10*100)}%`}}/></div></div>
+  <div className="starting-top"><button className="fs-icon" onClick={()=>go('home')} aria-label="Save and leave · محفوظ یې کړئ او ووځئ">←</button><span className="fs-count">{number}</span><div className="fs-bar" role="progressbar" aria-label="Starting check" aria-valuemin={0} aria-valuemax={max} aria-valuenow={number-1}><span style={{width:`${Math.min(95,(number-1)/25*100)}%`}}/></div></div>
   <h1 ref={heading} tabIndex={-1} className="starting-instruction"><Bi en={ins.en} ps={ins.ps}/></h1>
   {question.passage&&<p className="starting-passage" lang="en" dir="ltr">{question.passage}</p>}
   {['story','read'].includes(question.kind)&&<p className="starting-story-question"><span lang="en" dir="ltr">{question.question}</span> <span className="fs-ps" lang="ps" dir="rtl">{question.questionPs}</span></p>}
