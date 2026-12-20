@@ -27,11 +27,11 @@ test('the bank covers all 10 levels with enough questions to vary, and letter SO
  assert.ok(assessmentSkills.slice(0,3).flatMap(s=>s.questions).every(q=>q.kind==='onset'&&q.word.startsWith(q.answer)));
  const positions=new Set(assessmentQuestions.map(q=>assessmentOptions(q,'learner-1').indexOf(q.answer)));assert.equal(positions.size,3);
 });
-test('it adapts: short, and each child lands near their level, from Lesson 1 to Level 10',()=>{
+test('it adapts: long enough to judge, and each child lands at their level, from Lesson 1 to Level 10',()=>{
  let last=-1;
  for(let ability=0;ability<=assessmentSkills.length;ability++){
   const s=run(ability),r=assessmentRecommendation(s);
-  assert.equal(s.status,'completed');assert.ok(s.answers.length<=12,`ability ${ability}: ${s.answers.length} questions`);
+  assert.equal(s.status,'completed');assert.ok(s.answers.length<=MAX_ASSESSMENT_QUESTIONS&&s.answers.length>=(ability?14:9),`ability ${ability}: ${s.answers.length} questions`);
   const expected=ability?firstOfGroup(assessmentSkills[ability-1].startGroup):'L1-01';
   assert.equal(r.lessonId,expected,`ability ${ability}`);assert.ok(r.startIndex>=last);last=r.startIndex;
  }
