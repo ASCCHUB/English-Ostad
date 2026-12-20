@@ -45,7 +45,7 @@ function letterTask(l,a,n,c,kind='find'){
 }
 function wordBuild(l,a,n,id){const w=words[id]||{text:id};return {wordId:id,...base(l,a,n,'build',w.text,{text:'',audioId:w.audioId||englishClip(w.text),audioText:w.text,requiresDelivery:true,parentText:w.text,picture:pictureFor(id),pictureWord:pictureFor(id)?id:null}),tokens:w.segments&&!w.segments.some(s=>s.includes('_'))?w.segments.map(s=>gpcs[s]?.spelling||s):tokensFor(w.text),domain:'spelling'};}
 function sentenceBuild(l,a,n,text){const autoPunctuation=l.level===4&&Number(l.id.slice(3))<5;const tokens=tokensFor(text).filter(t=>!['"',','].includes(t)&&(!autoPunctuation||t!=='.'));return {...base(l,a,n,'build',tokens,{text:'',sceneText:text}),tokens,autoPunctuation:autoPunctuation?'.':null,domain:'sentence'};}
-function conventions(l,a,q,i){const sets=[['This is a cat.','this is a cat.','this is a Cat.'],['I like apples.','I likeapples.','Ilike apples.'],['This is a cat.','This is a cat','This is a cat..']];if(i===3){const t=sentenceBuild(l,a,i,'This is a cat.');t.id=q.id;t.pool=[...t.tokens,'this'];return t;}const options=sets[i%3];return {...base(l,a,i,'choice',options[0],{text:''}),id:q.id,options:options.map(text=>({id:text,text,noAudio:true})),domain:'sentence_conventions'};}
+function conventions(l,a,q,i){const sets=[['This is a cat.','this is a cat.','this is a Cat.'],['I like apples.','I likeapples.','Ilike apples.'],['This is a cat.','This is a cat','This is a cat..']];if(i===3||i>=6){const text=i===3?'This is a cat.':i===6?'I like apples.':'This is my bag.',t=sentenceBuild(l,a,i,text);t.id=q.id;t.pool=[...t.tokens,t.tokens[0].toLowerCase()];return t;}const options=sets[i%3];return {...base(l,a,i,'choice',options[0],{text:''}),id:q.id,options:options.map(text=>({id:text,text,noAudio:true})),domain:'sentence_conventions'};}
 // Words the child can already read by this lesson (used as wrong answers and extra tiles).
 function candidates(l,target){const index=lessonIndex(l);return course.words.filter(w=>course.lessons.findIndex(x=>x.id===w.introducedAt)<=index&&w.id!==String(target).toLowerCase()&&readable(l,w.id)).map(w=>w.id);}
 // Closest words first (same length, same letters in the same places): cat → mat, hat before sun.
@@ -63,15 +63,15 @@ function checkTask(l,a,q,i){
  if(['NameToLetter','LetterRecognition','CaseMatch','SoundToLetter','SoundMatch'].includes(q.type)){task=letterTask(l,a,i,target||String(q.answer).toLowerCase(),q.type==='NameToLetter'?'name':['SoundToLetter','SoundMatch'].includes(q.type)?'sound':q.type==='CaseMatch'?'case':'find');}
  else if(q.type==='ConstructCasePair'){task={...base(l,a,i,'build',q.answer,{text:'',parentText:'Match the upper- and lowercase letter.'}),tokens:q.answer,domain:'letter_form'};}
  else if(q.type==='SoundPicture'){task=pictureChoice(l,a,i,q.answer,true);}
- else if(['BuildFromAudio','IndependentBuild'].includes(q.type)){task=wordBuild(l,a,i,target||q.answer);}
+ else if(['BuildFromAudio','IndependentBuild'].includes(q.type)){task=wordBuild(l,a,i,q.target&&words[q.target]?q.target:target||q.answer);}
  else if(['SentenceOrder','SentenceBuild'].includes(q.type)){task=sentenceBuild(l,a,i,Array.isArray(q.answer)?q.answer.join(' '):q.answer);}
  else if(q.type==='StorySequence'){task={...base(l,a,i,'build',q.answer,{text:''}),tokens:q.answer,sequence:true};}
  else if(q.type==='LiteralMeaning'){
   const alternatives=unique([q.answer,...l.content.story.questions.map(x=>x.answer),...(l.content.story.sentences||[])]).slice(0,3);
   // The question is asked in English (text and audio); its Pashto is an optional help.
   task={...base(l,a,i,'choice',q.answer,{text:'',questionEn:q.question||q.questionEditorialOnly,questionPs:q.psQuestion,questionPsAudioId:q.psAudioId,audioId:q.questionAudioId||null}),options:alternatives.map(text=>({id:text,text}))};
- }else if(q.type==='MeaningChoice'&&l.content.sentences.length){const sentence=String(q.answer),foils=unique([sentence,...l.content.sentences]).slice(0,3);task={...base(l,a,i,'choice',sentence,{text:'',sceneText:sentence}),options:foils.map(text=>({id:text,text}))};if(foils.length<2)task=sentenceBuild(l,a,i,sentence);}
- else task=wordChoice(l,a,i,target||q.answer);
+ }else if(q.type==='MeaningChoice'&&(l.content.sentences.length||l.content.story?.sentences?.length)){const sentence=String(q.answer),foils=unique([sentence,...(l.content.sentences.length?l.content.sentences:l.content.story.sentences)]).slice(0,3);task={...base(l,a,i,'choice',sentence,{text:'',sceneText:sentence}),options:foils.map(text=>({id:text,text}))};if(foils.length<2)task=sentenceBuild(l,a,i,sentence);}
+ else task=wordChoice(l,a,i,q.target&&words[q.target]?q.target:target||q.answer);
  task.id=q.id;task.stage='check';task.domain=q.domain||task.domain;return task;
 }
 // Writing from listening: the child hears a word (or, from Level 4, a sentence) with nothing written or pictured,

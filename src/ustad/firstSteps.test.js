@@ -69,7 +69,7 @@ test('choice positions and unique tile identities are stable per attempt and cha
  for(const l of lessons)for(const t of l.tasks){if(t.mode==='build'){const tiles=taskTiles(t,'x');assert.equal(new Set(tiles.map(t=>t.id)).size,tiles.length);assert.ok(t.pool.length>=t.tokens.length);}if(t.mode==='choice')assert.equal(t.options.filter(o=>o.id===t.answer).length,1);}
 });
 test('all assessment sound/name targets, required recordings and instruction scripts are configured',()=>{
- for(const l of lessons){const checks=l.tasks.filter(t=>t.stage==='check');assert.equal(checks.length,5);assert.ok(checks.some(t=>t.constructed));for(const t of l.tasks){assert.ok(t.instructionPs);for(const id of [...(t.requiredClips||[]),t.cue?.audioId].filter(Boolean))assert.ok(recordings[id],l.id+':'+id);}}
+ for(const l of lessons){const checks=l.tasks.filter(t=>t.stage==='check');assert.equal(checks.length,8,l.id);assert.ok(checks.filter(t=>t.constructed).length>=3,l.id);for(const t of l.tasks){assert.ok(t.instructionPs);for(const id of [...(t.requiredClips||[]),t.cue?.audioId].filter(Boolean))assert.ok(recordings[id],l.id+':'+id);}}
  assert.equal(course.reviewStatus,'pending_review');assert.ok(Object.values(recordings).every(r=>r.file===null&&r.status==='pending_recording'));
 });
 test('live-reader receipts require the parent preference; pictures introduce oral names before scoring',()=>{
@@ -90,7 +90,7 @@ test('placement checks cover every preceding level and grant access without inve
  }
 });
 test('sentence conventions assess capitals, spaces and full stops without premature punctuation grading',()=>{
- const lesson=lessons.find(l=>l.assessmentKind==='sentence_conventions'),checks=lesson.tasks.filter(t=>t.stage==='check');assert.equal(checks.length,5);assert.ok(checks.some(t=>t.constructed));assert.ok(checks.some(t=>t.options?.some(o=>o.text==='I likeapples.')));assert.ok(checks.some(t=>t.options?.some(o=>o.text==='this is a cat.')));assert.ok(checks.some(t=>t.options?.some(o=>o.text==='This is a cat')));
+ const lesson=lessons.find(l=>l.assessmentKind==='sentence_conventions'),checks=lesson.tasks.filter(t=>t.stage==='check');assert.equal(checks.length,8);assert.ok(checks.some(t=>t.constructed));assert.ok(checks.some(t=>t.options?.some(o=>o.text==='I likeapples.')));assert.ok(checks.some(t=>t.options?.some(o=>o.text==='this is a cat.')));assert.ok(checks.some(t=>t.options?.some(o=>o.text==='This is a cat')));
  // Review questions at the start of a lesson come from earlier lessons, so look at the lesson's own sentence tasks.
  const early=lessons.find(l=>l.id==='L4-03').tasks.find(t=>t.mode==='build'&&!t.review);assert.equal(early.autoPunctuation,'.');assert.ok(!early.tokens.includes('.'));const later=lesson.tasks.find(t=>t.mode==='build'&&!t.review);assert.ok(later.tokens.includes('.'));
 });
@@ -128,4 +128,14 @@ test('reading for meaning: three new questions after every story, and a read-the
   const read=l.tasks.findIndex(t=>t.mode==='read');assert.ok(l.tasks.findIndex(t=>t.storyQuestion)>read,l.id);
  }
  for(const l of lessons.filter(l=>l.level>=3)){const t=l.tasks.filter(t=>t.readPicture);assert.ok(t.length>=1,l.id);assert.ok(t.every(x=>x.cue.text&&!x.cue.audioId&&x.options.every(o=>!o.audioId&&!o.audioText)),l.id);}
+});
+
+test('checks have 8 questions (7 to pass), and lessons finished with the old 5-question check stay finished',()=>{
+ for(const l of outlineLessons){const n=l.tasks.filter(t=>t.stage==='check').length;assert.equal(n,8,l.id);}
+ const meta=outlineLessons[10],checks=meta.tasks.filter(t=>t.stage==='check').map(t=>t.id);
+ assert.equal(grade({first:Object.fromEntries(checks.map((c,i)=>[c,i!==0]))},meta).correct,7);
+ assert.ok(!grade({first:Object.fromEntries(checks.map((c,i)=>[c,i>1]))},meta).passed,'6 of 8 is not enough');
+ const m={};for(const l of outlineLessons.slice(0,20)){const five=l.tasks.filter(t=>t.stage==='check').map(t=>t.id).slice(0,5);m[l.id]={first:Object.fromEntries(five.map((c,i)=>[c,i!==2])),taskCount:12,promptMode:'recorded_or_device'};}
+ const out=validateCourse({version:'first-steps-2026-10-27-v2',revision:1,startIndex:0,liveReader:false,lessons:{},mastered:m,resume:null,placement:null});
+ assert.equal(Object.keys(validateCourse(JSON.parse(JSON.stringify(out))).mastered).length,20);
 });
