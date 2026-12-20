@@ -26,3 +26,8 @@
 .starting-check h1.starting-instruction{font-size:18px;line-height:1.5}
 .starting-check .starting-options>button{font-size:30px;min-height:84px}
 .starting-check .starting-onset>button{font-size:44px}
+/* Never split a word across lines (wind/mill). Word answers stand one above the other so long words fit. */
+.starting-check .starting-options>button{overflow-wrap:normal;word-break:normal;hyphens:none}
+.starting-check .starting-hear,.starting-check .starting-read{grid-template-columns:1fr;max-width:420px;margin-inline:auto}
+.starting-check .starting-hear>button,.starting-check .starting-read>button{min-height:64px;font-size:clamp(22px,6.5vw,30px);padding:10px 16px}
+.starting-check .starting-read>button{font-size:clamp(18px,5vw,22px)}

@@ -20,7 +20,7 @@ function SoundPrompt({task,play,liveReader,teacher}){
 // Answer cards: letters, shapes or pictures. Picture choices that must be heard first get a speaker.
 function OptionGrid({task,options,session,event,play,word,size='big'}){
  const locked=session.currentSolved||!!task.cue?.requiresDelivery&&!session.listened.includes(task.cue.audioId)||(task.preClips||[]).some(id=>!session.listened.includes(id));
- return <div className={`fs-options fs-options-${size}`}>{options.map(o=><div className="fs-option" key={o.id}>
+ return <div className={`fs-options fs-options-${size} ${longOptions(options.map(o=>o.picture?'':o.text))?'fs-options-long':''}`}>{options.map(o=><div className="fs-option" key={o.id}>
   <button className={`fs-card ${session.currentSolved&&o.id===task.answer?'fs-done':''} ${isShape(o.text)?'fs-shape':''} ${(session.tries[task.id]||0)>=2&&!session.currentSolved&&o.id===task.answer?'fs-answer-hint':''}`} disabled={locked} onClick={()=>event({type:'ANSWER',value:o.id})} aria-label={o.picture?`Picture: ${o.pictureWord}`:isShape(o.text)?'Shape':`Letter ${o.text}`}>{o.picture?<Picture word={o.pictureWord} emoji={o.picture}/>:o.text}</button>
   {o.audioText&&(!o.audioId||canPlay(o.audioId))?<button className="fs-hear-choice" onClick={()=>o.audioId?play(o.audioId):word(o.audioText)} aria-label={`Hear ${o.audioText}`}>🔊</button>:null}
  </div>)}</div>;
@@ -127,3 +127,5 @@ const letterPair=task=>task.tokens?.length===2&&task.tokens.every(x=>x.length===
 // The component for a task, or null to use the general layout (other levels, or any check item that is not a letter pair).
 const anyLevelActivities={PictureWords,SayIt};
 export function activityFor(lesson,task){if(anyLevelActivities[task.activityType])return anyLevelActivities[task.activityType];if(lesson.level!==1)return null;if(task.activityType==='IndependentCheck'&&task.mode==='build'&&!letterPair(task))return null;return level1Activities[task.activityType]||null;}
+// Word answers longer than 5 letters stand one above the other on phones, so a word is never split across lines.
+export function longOptions(texts){return texts.some(t=>typeof t==='string'&&t.replace(/\s/g,'').length>5);}
