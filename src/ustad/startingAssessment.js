@@ -15,8 +15,8 @@
 import course from './firstSteps/course.json' with {type:'json'};
 import outline from './firstSteps/outline.json' with {type:'json'};
 import {wordPhoto} from './wordPhotos.js';
-export const ASSESSMENT_VERSION='starting-check-3';
-const MAX_QUESTIONS=16,START_RUNG=3;
+export const ASSESSMENT_VERSION='starting-check-4';
+const MAX_QUESTIONS=40,START_RUNG=3;
 const unitStart=id=>course.levels.flatMap(l=>l.units).find(u=>u.id===id).lessonIds[0];
 const unique=a=>[...new Set(a)];
 const pictured=w=>!!wordPhoto(w);
@@ -87,21 +87,34 @@ export const skillOf=question=>assessmentSkills.find(s=>s.questions.includes(que
 export const answerCorrect=(question,value)=>value===question.answer;
 // ---------- The adaptive run (replayed from the answers, so a saved check can always be checked again) ----------
 function random(seed){let n=2166136261;for(const c of String(seed))n=Math.imul(n^c.charCodeAt(0),16777619);return()=>{n=(Math.imul(n,1664525)+1013904223)>>>0;return n/4294967296;};}
+// Each class level is asked until it is clear: 5 right passes it, 3 wrong stops it (so 3 to 7 questions).
+// The search halves the levels left each time. When it ends, the highest level passed is asked again with
+// new questions (3 right keeps it, 2 wrong drops it); if that fails the search goes on below.
+const PASS_RIGHT=5,FAIL_WRONG=3,CONFIRM_RIGHT=3,CONFIRM_WRONG=2;
 function walk(state){
- const R=assessmentSkills.length;let lo=-1,hi=R,rung=START_RUNG,right=0,wrong=0,done=false;const results=[],asked=[];
+ const R=assessmentSkills.length;let lo=-1,hi=R,rung=START_RUNG,right=0,wrong=0,done=false,confirming=false;const results=[],asked=[],passed=[],confirmed=new Set();
  const pick=()=>{const pool=assessmentSkills[rung].questions,open=pool.filter(q=>!asked.includes(q.id)),fresh=open.filter(q=>!state.avoid.includes(q.id)),list=fresh.length?fresh:open;
   if(!list.length)return null;const r=random(state.seed+':'+asked.length);return list[Math.floor(r()*list.length)];};
- let next=pick();
+ // A level is settled: go on searching, check the level found once more, or stop (false).
+ const settle=ok=>{results.push({skill:assessmentSkills[rung].id,rung,correct:right,total:right+wrong,passed:ok,...(confirming?{check:true}:{})});
+  if(confirming){if(ok)confirmed.add(rung);else{hi=rung;passed.splice(passed.indexOf(rung),1);lo=passed.filter(x=>x<rung).reduce((a,b)=>Math.max(a,b),-1);}}
+  else if(ok){lo=Math.max(lo,rung);passed.push(rung);}else hi=Math.min(hi,rung);
+  right=0;wrong=0;
+  if(hi-lo>1){rung=lo+Math.max(1,Math.floor((hi-lo)/2));confirming=false;return true;}
+  if(lo>=0&&!confirmed.has(lo)){rung=lo;confirming=true;return true;}
+  return false;};
+ // The next question; a level whose questions have all been asked is settled by what was answered so far.
+ const following=()=>{for(let guard=0;guard<R*3;guard++){const q=pick();if(q)return q;if(!settle(right>wrong))return null;}return null;};
+ let next=following();
  for(const answer of state.answers){
   if(!next){done=true;break;}
   asked.push(next.id);if(answerCorrect(next,answer))right++;else wrong++;
-  if(right>=2||wrong>=2){const passed=right>=2;results.push({skill:assessmentSkills[rung].id,rung,correct:right,total:right+wrong,passed});
-   if(passed)lo=Math.max(lo,rung);else hi=Math.min(hi,rung);right=0;wrong=0;
-   if(hi-lo<=1){done=true;next=null;break;}
-   rung=lo+Math.max(1,Math.floor((hi-lo)/2));}
+  const [need,stop]=confirming?[CONFIRM_RIGHT,CONFIRM_WRONG]:[PASS_RIGHT,FAIL_WRONG];
+  if((right>=need||wrong>=stop)&&!settle(right>=need)){done=true;next=null;break;}
   if(asked.length>=MAX_QUESTIONS){done=true;next=null;break;}
-  next=pick();if(!next){done=true;break;}
+  next=following();if(!next){done=true;break;}
  }
+ if(!next)done=true;
  return {lo,hi,rung,results,asked,next:done?null:next,done};
 }
 export const freshAssessment=()=>({version:ASSESSMENT_VERSION,status:'intro',seed:'',avoid:[],answers:[],startedAt:null,completedAt:null});
@@ -134,12 +147,14 @@ export function validateAssessment(input){
  return state.status==='completed'?{...state,completedAt:input.completedAt}:state;
 }
 // Where to start, what went well and what to practise.
+// One line for each level asked (a level asked twice adds up); it counts as passed only if it was never failed.
+function mergeResults(list){const by=new Map();for(const r of list){const m=by.get(r.skill)||{skill:r.skill,rung:r.rung,correct:0,total:0,passed:true};m.correct+=r.correct;m.total+=r.total;m.passed=m.passed&&r.passed;by.set(r.skill,m);}return [...by.values()];}
 export function assessmentRecommendation(input){
  const state=validateAssessment(input);if(!state||!['completed','skipped'].includes(state.status))throw Error('Finish the starting check first');
  const w=state.status==='skipped'?{lo:-1,results:[],asked:[]}:walk(state),skill=w.lo>=0?assessmentSkills[w.lo]:null;
  const lessonId=skill?unitStart(skill.startGroup):outline.lessons[0].id,startIndex=outline.lessons.findIndex(l=>l.id===lessonId);
- return {level:outline.lessons[startIndex].level,startIndex,lessonId,skill:skill?.id||null,stoppedEarly:state.status==='completed'&&w.lo<0,results:w.results,
-  strengths:w.results.filter(r=>r.passed).map(r=>r.skill),practise:w.results.filter(r=>!r.passed).map(r=>r.skill),answered:w.asked.length,
+ return {level:outline.lessons[startIndex].level,startIndex,lessonId,skill:skill?.id||null,stoppedEarly:state.status==='completed'&&w.lo<0,results:mergeResults(w.results),
+  strengths:[...new Set(w.results.filter(r=>r.passed).map(r=>r.skill))].filter(id=>!w.results.some(r=>r.skill===id&&!r.passed)),practise:[...new Set(w.results.filter(r=>!r.passed).map(r=>r.skill))],answered:w.asked.length,
   band:w.lo<0?'new':w.lo<=4?'beginner':w.lo<=9?'intermediate':'advanced'};
 }
 export function assessmentPlacement(state){const clean=validateAssessment(state),r=assessmentRecommendation(clean);return {source:'starting-check',level:r.level,date:clean.completedAt,assessment:clean};}
