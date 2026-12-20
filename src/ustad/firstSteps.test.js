@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {course,lessons,taskTiles,taskOptions,recordings} from './firstSteps/tasks.js';
-import {freshCourse,freshSession,outlineLessons,changeCourse,validateCourse,isUnlocked,continueIndex,grade,finishedToday,pacedOut,setDailyLimit} from './firstSteps/state.js';
+import {freshCourse,freshSession,outlineLessons,changeCourse,validateCourse,isUnlocked,continueIndex,grade,finishedToday,pacedOut,setDailyLimit,setUnlockEverything} from './firstSteps/state.js';
 import {mergeCourseProfile} from './firstSteps/profile.js';
 import {freshProfile} from './engine.js';
 import {persistCourse,hydrateCourse} from './firstSteps/store.js';
@@ -138,4 +138,17 @@ test('checks have 8 questions (7 to pass), and lessons finished with the old 5-q
  const m={};for(const l of outlineLessons.slice(0,20)){const five=l.tasks.filter(t=>t.stage==='check').map(t=>t.id).slice(0,5);m[l.id]={first:Object.fromEntries(five.map((c,i)=>[c,i!==2])),taskCount:12,promptMode:'recorded_or_device'};}
  const out=validateCourse({version:'first-steps-2026-10-27-v2',revision:1,startIndex:0,liveReader:false,lessons:{},mastered:m,resume:null,placement:null});
  assert.equal(Object.keys(validateCourse(JSON.parse(JSON.stringify(out))).mastered).length,20);
+});
+
+const solveLesson=(p,i)=>{let guard=0;while(p.lessons[lessons[i].id]?.status!=='completed'&&guard++<200)p=solve(p,i);return p;};
+test('"Unlock every lesson" opens every lesson in every level, and switching it off keeps finished lessons',()=>{
+ let p=freshCourse();const last=outlineLessons.length-1;
+ assert.ok(!isUnlocked(p,last));
+ setUnlockEverything(true);
+ try{
+  assert.ok(outlineLessons.every((l,i)=>isUnlocked(p,i)),'every lesson opens');
+  p=solveLesson(p,last);assert.ok(p.mastered[outlineLessons[last].id],'a lesson far ahead can be studied and finished');
+  assert.ok(!pacedOut(p,1));
+ }finally{setUnlockEverything(false);}
+ assert.ok(!isUnlocked(p,last-1),'normal order is back');assert.ok(isUnlocked(p,last),'the finished lesson stays open');assert.ok(p.mastered[outlineLessons[last].id]);
 });

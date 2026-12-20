@@ -366,4 +366,5 @@ export const screenRows=[
 ['More sounds, longer words','نور اوازونه، اوږده لفظونه','Nor awazuna, ogda lafzuna','مزید آوازیں، لمبے الفاظ','Mazeed awazein, lambe alfaaz'],
 ['Listen. Then build the sentence you hear.','جمله واورئ. بیا یې له لفظونو نه جوړه کړئ.','Jumla wawrai. Bya ye la lafzuno na jora krai.','جملہ سنیں۔ پھر اسے الفاظ سے بنائیں۔','Jumla sunein. Phir use alfaaz se banayein.'],
 ['Read the story again. Then answer the question.','قیصه بیا ولولئ. بیا پوښتنې ته ځواب ورکړئ.','Qissa bya wololai. Bya pukhtane ta zawab warkrai.','کہانی دوبارہ پڑھیں۔ پھر سوال کا جواب دیں۔','Kahani dobara parhein. Phir sawal ka jawab dein.'],
+['Unlock every lesson in every class (for grown-ups and testers)','په ټولو ټولګیو کې هر سبق پرانیزئ (د مشرانو او ازمویونکو لپاره)','Pa tolo tolgayo ke har sabaq pranizai (da masharano aw azmoyunko lapara)','ہر کلاس کا ہر سبق کھولیں (بڑوں اور جانچنے والوں کے لیے)','Har class ka har sabaq kholein (baron aur jaanchne walon ke liye)'],
 ];
