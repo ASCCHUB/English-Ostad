@@ -22,6 +22,7 @@ const lines={
  'Listen to each word.':'ہر لفظ سنیں۔',
  'Read the word. Which picture shows it?':'لفظ پڑھیں۔ کون سی تصویر اسے دکھاتی ہے؟',
  'Listen. Then build the word with letters.':'سنیں، پھر حروف سے لفظ بنائیں۔',
+ 'Listen. Then build the sentence you hear.':'جملہ سنیں۔ پھر اسے الفاظ سے بنائیں۔',
  'Which letter is missing? Put it in its place.':'کون سا حرف غائب ہے؟ اسے اس کی جگہ پر رکھیں۔',
  'Look at these words, listen and remember them. Some letters here do not make their usual sound.':'یہ الفاظ دیکھیں، سنیں اور یاد رکھیں۔ یہاں کچھ حروف اپنی عام آواز نہیں دیتے۔',
  'Put the words in order to make the sentence.':'الفاظ کو ترتیب سے رکھ کر جملہ بنائیں۔',

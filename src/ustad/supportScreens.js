@@ -364,4 +364,5 @@ export const screenRows=[
 ['Your learning path','ستاسو د زده کړې لار','Staso da zda kre laar','آپ کا سیکھنے کا راستہ','Aap ka seekhne ka rasta'],
 ['Opening the game…','لوبه پرانیستل کېږي…','Loba pranistal kegi…','کھیل کھل رہا ہے…','Khel khul raha hai…'],
 ['More sounds, longer words','نور اوازونه، اوږده لفظونه','Nor awazuna, ogda lafzuna','مزید آوازیں، لمبے الفاظ','Mazeed awazein, lambe alfaaz'],
+['Listen. Then build the sentence you hear.','جمله واورئ. بیا یې له لفظونو نه جوړه کړئ.','Jumla wawrai. Bya ye la lafzuno na jora krai.','جملہ سنیں۔ پھر اسے الفاظ سے بنائیں۔','Jumla sunein. Phir use alfaaz se banayein.'],
 ];
