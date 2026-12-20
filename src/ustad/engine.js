@@ -1,9 +1,9 @@
 import {validateGames} from './games/progress.js';
 import {validateAssessment} from './startingAssessment.js';
-import {validateCourse} from './firstSteps/state.js';
+import {validateCourse,salvageCourse,mergeCourses} from './firstSteps/state.js';
 import {validateFoxLessons} from './foxLessonModel.js';
 import {validateLearning} from './studyValidation.js';
-import {validateAdventure} from './adventureSettings.js';
+import {validateAdventure,defaultAdventure} from './adventureSettings.js';
 import {validateAdult} from './adultPractice.js';
 export const freshProfile = (name='Little Explorer')=>({id:globalThis.crypto?.randomUUID?.()||String(Date.now()),name,level:'Little Learner',xp:0,completed:[],results:[],words:{},days:[],minutes:0});
 export function recordWord(profile,id,correct,now=Date.now(),mode='practice') {
@@ -95,4 +95,58 @@ export function validateSaved(input) {
   });
   if(new Set(profiles.map(p=>p.id)).size!==profiles.length)fail();
   return {profiles,active:integer(input.active)&&input.active<profiles.length?input.active:0,language:['en','ps','rps','ur','rur','all'].includes(input.language)?input.language:'ps',goal:[2,3,5,7].includes(input.goal)?input.goal:3};
+}
+
+// ---------- Keeping progress safe ----------
+// validateSaved is strict: one field it does not recognise (often written by an older or newer app version)
+// used to reject the whole save, and the app then started again with an empty learner. recoverSaved keeps
+// every learner and everything that can still be trusted, part by part, and repairs or drops only what is
+// broken. It is used when the strict check fails: on start-up, for backups, and for saves found from earlier.
+const tryOr=(fn,fallback)=>{try{return fn();}catch{return fallback;}};
+function recoverProfile(p){
+ const object=o=>o&&typeof o==='object'&&!Array.isArray(o),integer=n=>Number.isSafeInteger(n)&&n>=0,day=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x);
+ if(!object(p))return null;
+ const whole=tryOr(()=>validateSaved({profiles:[p]}).profiles[0],null);if(whole)return whole;
+ const base={id:typeof p.id==='string'&&p.id?p.id.slice(0,80):freshProfile().id,name:typeof p.name==='string'&&p.name.trim()?p.name.trim().slice(0,30):'Little Explorer',
+  level:LEVELS.includes(p.level)?p.level:'Little Learner',xp:integer(p.xp)?p.xp:0,
+  completed:Array.isArray(p.completed)?[...new Set(p.completed.filter(x=>typeof x==='string'))].slice(0,20000):[],
+  days:Array.isArray(p.days)?[...new Set(p.days.filter(day))].slice(0,20000):[],
+  words:object(p.words)?Object.fromEntries(Object.entries(p.words).filter(([id,w])=>/^word-\d+$/.test(id)&&object(w)&&integer(w.correct)&&integer(w.attempts)&&w.correct<=w.attempts&&Number.isFinite(w.due)&&w.due>=0).slice(0,5000)):{},
+  results:Array.isArray(p.results)?p.results.filter(r=>object(r)&&typeof r.date==='string'&&Number.isFinite(Date.parse(r.date))&&typeof r.mode==='string'&&integer(r.score)&&integer(r.total)&&r.total>=1&&r.score<=r.total&&Array.isArray(r.review)&&r.review.every(x=>typeof x==='string')).slice(-20000):[],
+  activityLog:Array.isArray(p.activityLog)?p.activityLog.filter(a=>object(a)&&typeof a.id==='string'&&day(a.date)).slice(-20000):[],
+  minutes:Number.isFinite(p.minutes)&&p.minutes>=0?p.minutes:0};
+ const parts={firstSteps:salvageCourse(p.firstSteps)};
+ for(const [key,check] of [['startingAssessment',validateAssessment],['foxLessons',validateFoxLessons],['games',validateGames],['adult',validateAdult],['learning',validateLearning]])
+  if(p[key]!==undefined&&tryOr(()=>{check(p[key]);return true;},false))parts[key]=p[key];
+ // Adventure: keep the settings that still pass, and its lesson record if it is readable.
+ const adventure=tryOr(()=>validateAdventure(p.adventure),null)||tryOr(()=>validateAdventure({...defaultAdventure,events:p.adventure?.events}),null);if(adventure)parts.adventure=adventure;
+ return tryOr(()=>validateSaved({profiles:[{...base,...parts}]}).profiles[0],tryOr(()=>validateSaved({profiles:[{...base,firstSteps:parts.firstSteps}]}).profiles[0],null));
+}
+export function recoverSaved(input){
+ const object=o=>o&&typeof o==='object'&&!Array.isArray(o);
+ const strict=tryOr(()=>validateSaved(input),null);if(strict)return strict;
+ const seen=new Set(),profiles=(object(input)&&Array.isArray(input.profiles)?input.profiles:[]).slice(0,20).map(recoverProfile).filter(p=>p&&!seen.has(p.id)&&seen.add(p.id));
+ if(!profiles.length)throw new Error('No learner could be recovered');
+ return validateSaved({...(object(input)?input:{}),profiles});
+}
+// The same learner in two saves: keep everything either one has finished.
+export function mergeProfile(a,b){
+ const words={...b.words};for(const [id,w] of Object.entries(a.words))if(!words[id]||w.attempts>=words[id].attempts)words[id]=w;
+ const key=r=>r.date+r.mode,results=[...new Map([...b.results,...a.results].map(r=>[key(r),r])).values()].sort((x,y)=>Date.parse(x.date)-Date.parse(y.date)).slice(-20000);
+ const events={...(b.adventure?.events||{}),...(a.adventure?.events||{})};
+ const merged={...b,...a,xp:Math.max(a.xp,b.xp),completed:[...new Set([...b.completed,...a.completed])],days:[...new Set([...b.days,...a.days])].sort(),words,results,
+  minutes:Math.max(a.minutes||0,b.minutes||0),activityLog:[...new Map([...(b.activityLog||[]),...(a.activityLog||[])].map(x=>[x.id+x.date,x])).values()],
+  firstSteps:mergeCourses(a.firstSteps,b.firstSteps),...(a.adventure||b.adventure?{adventure:{...(b.adventure||{}),...(a.adventure||{}),events}}:{})};
+ return recoverProfile(merged)||a;
+}
+const untouched=p=>p.name==='Little Explorer'&&!p.completed.length&&!Object.keys(p.firstSteps?.mastered||{}).length&&!p.results.length;
+// Join a found save (an earlier copy, a backup) into the current one. Learners are matched by id; a learner only
+// in the found save is added (and replaces a still-empty starting learner). Returns the new save and what changed.
+export function mergeSaved(current,found){
+ const cur=recoverSaved(current),old=recoverSaved(found);let profiles=[...cur.profiles];const restored=[];
+ for(const p of old.profiles){const i=profiles.findIndex(x=>x.id===p.id);
+  if(i>=0){profiles[i]=mergeProfile(profiles[i],p);restored.push(p.name);}
+  else if(profiles.length===1&&untouched(profiles[0])){profiles=[p];restored.push(p.name);}
+  else if(profiles.length<20){profiles.push(p);restored.push(p.name);}}
+ return {saved:validateSaved({...cur,profiles,active:Math.min(cur.active,profiles.length-1)}),restored};
 }

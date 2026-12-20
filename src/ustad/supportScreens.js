@@ -366,4 +366,5 @@ export const screenRows=[
 ['More sounds, longer words','نور اوازونه، اوږده لفظونه','Nor awazuna, ogda lafzuna','مزید آوازیں، لمبے الفاظ','Mazeed awazein, lambe alfaaz'],
 ['Listen. Then build the sentence you hear.','جمله واورئ. بیا یې له لفظونو نه جوړه کړئ.','Jumla wawrai. Bya ye la lafzuno na jora krai.','جملہ سنیں۔ پھر اسے الفاظ سے بنائیں۔','Jumla sunein. Phir use alfaaz se banayein.'],
 ['Read the story again. Then answer the question.','قیصه بیا ولولئ. بیا پوښتنې ته ځواب ورکړئ.','Qissa bya wololai. Bya pukhtane ta zawab warkrai.','کہانی دوبارہ پڑھیں۔ پھر سوال کا جواب دیں۔','Kahani dobara parhein. Phir sawal ka jawab dein.'],
+['The app was updated. Your learners and finished lessons were kept.','اپلیکیشن نوی شو. ستاسو زده کوونکي او بشپړ شوي سبقونه خوندي پاتې شول.','Application naway sho. Staso zda kawunki aw bashpar shawi sabaquna khwandi pate shwal.','ایپ اپ ڈیٹ ہو گئی۔ آپ کے طلبہ اور مکمل اسباق محفوظ رہے۔','App update ho gayi. Aap ke talaba aur mukammal asbaq mehfooz rahe.'],
 ];
