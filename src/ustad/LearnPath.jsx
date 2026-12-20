@@ -1,10 +1,10 @@
-import {useMemo,useState} from 'react';
+import {useEffect,useMemo,useRef,useState} from 'react';
 import WordPicture from './WordPicture.jsx';
 import {Bi} from './firstSteps/Bilingual.jsx';
 import {support} from './supportCopy.js';
 import {SayIt} from './firstSteps/activities.jsx';
 import {sayWord} from './firstSteps/audio.js';
-import {lessons as courseLessons} from './firstSteps/tasks.js';
+import {lessons as courseLessons,course as courseData} from './firstSteps/tasks.js';
 import {continueIndex,isUnlocked,lessonPlace,skippedByTest,pacedOut} from './firstSteps/state.js';
 import {hydrateCourse} from './firstSteps/store.js';
 import {wordPhoto} from './wordPhotos.js';
@@ -20,10 +20,15 @@ const shuffle=(list,seed)=>{let n=seed*9301+49297;return list.map(x=>{n=(n*9301+
 export function LearnMap({profile,go}){
  const list=useMemo(()=>classProgress(profile),[profile]);
  const [open,setOpen]=useState(()=>currentClass(profile));
- const course=hydrateCourse(profile),next=continueIndex(course);
- return <section className="lp-map" data-no-support>
+ const course=hydrateCourse(profile),next=continueIndex(course),[query,setQuery]=useState(''),box=useRef(null);
+ // Open on the child's place: the current lesson is scrolled into view.
+ useEffect(()=>{box.current?.querySelector('.lp-next')?.scrollIntoView?.({block:'center',behavior:'smooth'});},[open]);
+ const q=query.trim().toLowerCase(),found=q?courseLessons.map((l,at)=>({l,at})).filter(({l})=>[l.title,l.titlePs||'',...l.content.letters].join(' ').toLowerCase().includes(q)).slice(0,40):[];
+ return <section className="lp-map" data-no-support ref={box}>
   <Bi as="h2" en="My classes" ps="زما ټولګي"/>
-  {list.map(c=><article key={c.number} className={`lp-class ${c.complete?'lp-complete':''} ${c.current?'lp-current':''} ${c.unlocked?'':'lp-locked'}`}>
+  <label className="lp-search"><Bi en="Find a lesson" ps="سبق پیدا کړئ" ur="سبق تلاش کریں"/><input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="ay, story, family…" lang="en" dir="ltr"/></label>
+  {q&&<div className="lp-lessons lp-found" aria-live="polite">{found.length?found.map(({l,at})=><LessonButton key={l.id} l={l} at={at} course={course} next={next} go={go} showPlace/>):<Bi as="p" className="lp-note" en="No lesson has that name." ps="هېڅ سبق دا نوم نه لري." ur="کسی سبق کا یہ نام نہیں۔"/>}</div>}
+  {!q&&list.map(c=><article key={c.number} className={`lp-class ${c.complete?'lp-complete':''} ${c.current?'lp-current':''} ${c.unlocked?'':'lp-locked'}`}>
    <button className="lp-class-head" aria-expanded={open===c.number} onClick={()=>setOpen(open===c.number?0:c.number)}>
     <span className="lp-class-number" aria-hidden="true">{c.complete?'✓':c.unlocked?c.number:'🔒'}</span>
     <span className="lp-class-title"><Bi en={`Class ${c.number} · ${c.en}`} ps={`ټولګی ${c.number}${c.ps?' · '+c.ps:''}`}/><span className="lp-class-count">{c.done} / {c.total} {c.source==='course'?'lessons':'steps'}</span></span>
@@ -37,17 +42,29 @@ export function LearnMap({profile,go}){
   </article>)}
  </section>;
 }
+// One lesson: done ✓, the place to continue (highlighted), open ▶ or locked 🔒, with "skipped by test" and
+// "opens tomorrow" where they apply. Used by the class map and by the search results, so both always agree.
+function LessonButton({l,at,course,next,go,showPlace=false}){
+ const done=!!course.mastered[l.id],skipped=skippedByTest(course,at),openLesson=isUnlocked(course,at),place=lessonPlace(at);
+ return <button className={`lp-lesson ${done?'lp-done':''} ${skipped?'lp-skipped':''} ${at===next?'lp-next':''}`} disabled={!openLesson} onClick={()=>go('beginner-lesson',at)} aria-current={at===next?'step':undefined}>
+  <span aria-hidden="true">{done?'✓':openLesson?'▶':'🔒'} <b className="lp-num" aria-label={`Lesson ${place.number}`}>{showPlace?`${place.level}·${place.number}`:place.number}</b></span>
+  {l.content.letters.length?<span className="lp-letters" lang="en" dir="ltr">{l.content.letters.join(' ')}</span>:<Bi en={l.title} ps={l.titlePs}/>}
+  {at===next&&!done&&<Bi as="small" className="lp-here" en="Continue here" ps="دلته جاري یې کړئ" ur="یہاں سے جاری رکھیں"/>}
+  {skipped&&<Bi as="small" en="Skipped by test" ps="د ازموینې له مخې پرېښودل شو"/>}{pacedOut(course,at)&&<Bi as="small" en="Opens tomorrow" ps="سبا پرانیستل کېږي" ur="کل کھلے گا"/>}
+ </button>;
+}
+// A course class, unit by unit: the unit with the place to continue is open, the others are folded (a tap opens
+// them), and each shows how many lessons are done.
 function CourseClass({c,course,next,profile,go}){
- const ids=new Set(c.lessonIds);
- return <div className="lp-lessons">{courseLessons.map((l,at)=>{if(!ids.has(l.id))return null;
-  const done=!!course.mastered[l.id],skipped=skippedByTest(course,at),openLesson=isUnlocked(course,at),place=lessonPlace(at),units=topicUnits.filter(u=>u.after===l.id);
-  return [<button key={l.id} className={`lp-lesson ${done?'lp-done':''} ${skipped?'lp-skipped':''} ${at===next?'lp-next':''}`} disabled={!openLesson} onClick={()=>go('beginner-lesson',at)}>
-    <span aria-hidden="true">{done?'✓':openLesson?'▶':'🔒'} <b className="lp-num" aria-label={`Lesson ${place.number}`}>{place.number}</b></span>
-    {l.content.letters.length?<span className="lp-letters" lang="en" dir="ltr">{l.content.letters.join(' ')}</span>:<Bi en={l.title} ps={l.titlePs}/>}{skipped&&<Bi as="small" en="Skipped by test" ps="د ازموینې له مخې پرېښودل شو"/>}{pacedOut(course,at)&&<Bi as="small" en="Opens tomorrow" ps="سبا پرانیستل کېږي" ur="کل کھلے گا"/>}
-   </button>,
-   ...units.map(u=>{const reached=topicUnitReached(profile,u),seen=profile.completed?.includes(u.id);return <button key={u.id} className={`lp-lesson lp-topic ${seen?'lp-done':''}`} disabled={!reached} onClick={()=>go('topic-unit',topicUnits.indexOf(u))}>
-    <span aria-hidden="true">{seen?'✓':reached?'★':'🔒'}</span><Bi en={u.en} ps={u.ps}/></button>;})];
- })}{c.lessonIds.filter(id=>course.mastered[id]).length>=2&&<button className="lp-lesson lp-topic" onClick={()=>go('word-practice')}><span aria-hidden="true">↻</span><Bi en="Word practice" ps="د لفظونو مشق" ur="الفاظ کی مشق"/></button>}</div>;
+ const ids=new Set(c.lessonIds),units=courseData.levels.flatMap(l=>l.units.map(u=>({...u,level:l.number}))).filter(u=>u.lessonIds.some(id=>ids.has(id)));
+ return <div className="lp-units">{units.map((u,n)=>{const list=u.lessonIds.map(id=>({l:courseLessons.find(x=>x.id===id),at:courseLessons.findIndex(x=>x.id===id)})),done=list.filter(x=>course.mastered[x.l.id]).length,here=list.some(x=>x.at===next),allDone=done===list.length;
+  return <details key={u.id} className={`lp-unit ${here?'lp-unit-current':''} ${allDone?'lp-unit-done':''}`} open={here}>
+   <summary><span className="lp-unit-icon" aria-hidden="true">{allDone?'✓':here?'★':'•'}</span><span className="lp-unit-title" lang="en" dir="ltr">{u.title}</span><span className="lp-unit-count">{done}/{list.length}</span></summary>
+   <div className="lp-lessons">{list.map(({l,at})=>[<LessonButton key={l.id} l={l} at={at} course={course} next={next} go={go}/>,
+    ...topicUnits.filter(t=>t.after===l.id).map(t=>{const reached=topicUnitReached(profile,t),seen=profile.completed?.includes(t.id);return <button key={t.id} className={`lp-lesson lp-topic ${seen?'lp-done':''}`} disabled={!reached} onClick={()=>go('topic-unit',topicUnits.indexOf(t))}>
+     <span aria-hidden="true">{seen?'✓':reached?'★':'🔒'}</span><Bi en={t.en} ps={t.ps}/></button>;})])}</div>
+  </details>;})}
+  {c.lessonIds.filter(id=>course.mastered[id]).length>=2&&<div className="lp-lessons"><button className="lp-lesson lp-topic" onClick={()=>go('word-practice')}><span aria-hidden="true">↻</span><Bi en="Word practice" ps="د لفظونو مشق" ur="الفاظ کی مشق"/></button></div>}</div>;
 }
 function AdventureClass({c,go}){
  return <div className="lp-lessons">{c.lessons.map(l=><button key={l.id} className={`lp-lesson ${l.status==='done'?'lp-done':''} ${l.status==='current'?'lp-next':''}`} disabled={l.status==='later'} onClick={()=>go('path-lesson',l.index)}>

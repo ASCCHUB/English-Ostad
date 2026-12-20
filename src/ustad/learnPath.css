@@ -58,3 +58,21 @@
 .lp-num{font-size:18px;font-weight:900}
 @media (max-width:700px){.explorer-footer{display:none!important}}
 .lp-topic-view .fs-icon{min-width:48px;min-height:48px;width:48px;height:48px;padding:0;border-radius:14px;font-size:22px;background:var(--surface-soft,#eaf4fa);border:1px solid #9dbccd;color:inherit;display:inline-grid;place-items:center}
+/* Lessons by unit (2026-12-20): folded units, the current one open, a search box. */
+.lp-search{display:flex;flex-direction:column;gap:6px;margin:6px 0 14px;font-weight:700}
+.lp-search input{width:100%;max-width:420px;min-height:46px;padding:8px 14px;border-radius:14px;border:1px solid var(--edge,#b9cfda);font:inherit;background:var(--surface,#fff)}
+.lp-units{display:grid;gap:8px}
+.lp-unit{border:1px solid var(--edge,#d5e3dc);border-radius:16px;background:var(--surface,#fffdf6)}
+.lp-unit>summary{display:grid;grid-template-columns:28px 1fr auto;align-items:center;gap:10px;min-height:52px;padding:8px 14px;cursor:pointer;list-style:none;font-weight:800}
+.lp-unit>summary::-webkit-details-marker{display:none}
+.lp-unit>summary::after{content:'▾';grid-column:3;justify-self:end;opacity:.6;margin-left:8px}
+.lp-unit[open]>summary::after{content:'▴'}
+.lp-unit>summary{grid-template-columns:28px 1fr auto auto}
+.lp-unit-count{font-size:13px;opacity:.75}
+.lp-unit-current{border:2px solid #1b6fb8}
+.lp-unit-done>summary{opacity:.85}
+.lp-unit>.lp-lessons{padding:0 10px 12px}
+.lp-here{font-weight:800;color:#1b6fb8}
+.lp-found{margin-bottom:16px}
+[data-color-mode=dark] .lp-unit,[data-color-mode=dark] .lp-search input{background:var(--surface,#1d2a33);border-color:var(--edge,#3a5160)}
+[data-color-mode=dark] .lp-here{color:#90c6e9}
