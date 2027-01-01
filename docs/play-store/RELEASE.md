@@ -33,6 +33,19 @@ This runs the tests and the release check, builds the app and writes **`output/E
 
 For every new upload, first raise `versionCode` by 1 (and update `versionName`) in `android/app/build.gradle`.
 
+## 2b. Or build the upload file on GitHub (no computer setup)
+
+Add your key to the repository once, as secrets: on GitHub open **Settings → Secrets and variables → Actions → New repository secret** and add:
+
+| Name | Value |
+|---|---|
+| `ANDROID_KEYSTORE_BASE64` | your `.jks` file as base64 text (Windows PowerShell: `[Convert]::ToBase64String([IO.File]::ReadAllBytes("english-ustad-upload.jks"))`; Mac/Linux: `base64 -w0 english-ustad-upload.jks`) |
+| `ANDROID_KEYSTORE_PASSWORD` | the keystore password |
+| `ANDROID_KEY_ALIAS` | the key alias (usually `upload`) |
+| `ANDROID_KEY_PASSWORD` | the key password |
+
+Secrets stay hidden: nobody, including people you add to the repository, can read them back. Then open **Actions → Google Play upload file → Run workflow**. When it finishes, download **English-Ustad-PLAY-STORE-AAB** from the run page, unzip it, and upload `English-Ustad.aab` to the Play Console. The file is kept for 7 days.
+
 ## 3. Put the privacy policy online
 
 Google Play needs a public web address for the privacy policy. Put a contact email in place of `CONTACT_EMAIL` in `docs/play-store/privacy-policy.html`, then host that one file for free, for example on GitHub Pages or Google Sites. Use its address in the Play Console.
