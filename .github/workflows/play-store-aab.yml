@@ -1,0 +1,69 @@
+name: Google Play upload file
+
+# Builds the signed .aab for Google Play. Run it by hand from the Actions tab (Run workflow).
+# It needs four repository secrets (Settings > Secrets and variables > Actions), see docs/play-store/RELEASE.md:
+# ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-aab:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-36 build-tools;36.0.0'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Put the signing key in place
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ] || [ -z "$KEYSTORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
+            echo "::error::The signing key secrets are missing. See docs/play-store/RELEASE.md, section 2b."
+            exit 1
+          fi
+          printf '%s' "$KEYSTORE_BASE64" | base64 -d > android/english-ustad-upload.jks
+          {
+            echo "storeFile=english-ustad-upload.jks"
+            echo "storePassword=$KEYSTORE_PASSWORD"
+            echo "keyAlias=$KEY_ALIAS"
+            echo "keyPassword=$KEY_PASSWORD"
+          } > android/keystore.properties
+
+      - name: Build the upload file
+        run: |
+          chmod +x android/gradlew
+          npm run android:aab
+
+      - name: Remove the signing key
+        if: always()
+        run: rm -f android/english-ustad-upload.jks android/keystore.properties
+
+      - name: Upload the .aab
+        uses: actions/upload-artifact@v4
+        with:
+          name: English-Ustad-PLAY-STORE-AAB
+          path: output/English-Ustad.aab
+          if-no-files-found: error
+          retention-days: 7
